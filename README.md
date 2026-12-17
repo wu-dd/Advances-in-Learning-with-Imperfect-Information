@@ -1,7 +1,7 @@
 # Advances in Learning with Imperfect Information
 
 ![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
-![Contrib](https://img.shields.io/badge/Contributions-Welcome-278ea5) ![PaperNum](https://img.shields.io/badge/Number%20of%20Items-1148-FF6F00) ![Stars](https://img.shields.io/github/stars/wu-dd/Advances-in-Learning-with-Imperfect-Information?color=yellow&label=Stars) ![Forks](https://img.shields.io/github/forks/wu-dd/Advances-in-Learning-with-Imperfect-Information?color=green&label=Forks)
+![Contrib](https://img.shields.io/badge/Contributions-Welcome-278ea5) ![PaperNum](https://img.shields.io/badge/Number%20of%20Items-1149-FF6F00) ![Stars](https://img.shields.io/github/stars/wu-dd/Advances-in-Learning-with-Imperfect-Information?color=yellow&label=Stars) ![Forks](https://img.shields.io/github/forks/wu-dd/Advances-in-Learning-with-Imperfect-Information?color=green&label=Forks)
 
 Curated lists of papers and code on **machine learning when the supervision is imperfect**: labels come as candidate sets or as labels an example does *not* have, training data are corrupted or incomplete, and the feedback used to align models is noisy or wrong.
 
@@ -15,9 +15,9 @@ Curated lists of papers and code on **machine learning when the supervision is i
 | Topic | What is imperfect | Papers | With code |
 |---|---|---:|---:|
 | [Partial & Complementary Label Learning](./partial-complementary-label-learning.md) | Classification when each training example comes with a set of candidate labels, only one of which is correct (partial labels), or with labels it does not belong to (complementary labels). | 344 | 175 |
-| [Generative Modeling with Imperfect Information](./generative-modeling.md) | Generative models, mostly for images, trained from corrupted, incomplete, biased or weakly labeled data, or aligned with noisy feedback. | 232 | 117 |
+| [Generative Modeling with Imperfect Information](./generative-modeling.md) | Generative models, mostly for images, trained from corrupted, incomplete, biased or weakly labeled data, or aligned with noisy feedback. | 233 | 117 |
 | [LLM Post-Training with Imperfect Information](./llm-post-training.md) | Fine-tuning and aligning language models when preference labels, reward models, verifiers or demonstrations are noisy, weak, incomplete or corrupted. | 572 | 249 |
-| **Total** | | **1148** | **541** |
+| **Total** | | **1149** | **541** |
 <!-- stats:end -->
 
 Each list keeps papers from top conferences and journals, links the official paper page and, where one exists, the official code (:octocat:). Within each section the newest papers come first.

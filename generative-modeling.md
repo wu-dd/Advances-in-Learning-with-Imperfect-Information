@@ -1,7 +1,7 @@
 # Generative Modeling with Imperfect Information
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
-<img src="https://img.shields.io/badge/Contributions-Welcome-278ea5" alt="Contrib"/> <img src="https://img.shields.io/badge/Number%20of%20Items-232-FF6F00" alt="PaperNum"/>
+<img src="https://img.shields.io/badge/Contributions-Welcome-278ea5" alt="Contrib"/> <img src="https://img.shields.io/badge/Number%20of%20Items-233-FF6F00" alt="PaperNum"/>
 
 A curated list of recent papers (2024 – now) on **generative modeling with imperfect information**, with a focus on **image generation**.
 
@@ -286,6 +286,7 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [$\alpha$-DPO: Robust Preference Alignment for Diffusion Models via $\alpha$ Divergence](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a4c17d9b88eaefc9bdf7c656ffc8ce55-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/yangli-lab/Diffusion_alpha-DPO_ICLR2026)
 - [Learning from Noisy Preferences: A Semi-Supervised Learning Approach to Direct Preference Optimization](https://proceedings.iclr.cc/paper_files/paper/2026/hash/17061a94c3c7fda5fa24bbdd1832fa99-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/xinxinliu-ai/Semi-DPO)
 - [ViPO: Visual Preference Optimization at Scale](https://proceedings.iclr.cc/paper_files/paper/2026/hash/33bb58be3f0e903c75afa73d75b5c67e-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/liming-ai/ViPO)
+- [Offline Preference Optimization for Rectified Flow with Noise-Tracked Pairs](https://icml.cc/virtual/2026/poster/64432) (ICML 2026)
 - [Smoothed Preference Optimization via ReNoise Inversion for Aligning Diffusion Models with Varied Human Preferences](https://proceedings.mlr.press/v267/lu25l.html) (ICML 2025) [:octocat:](https://github.com/JaydenLyh/SmPO)
 - [Automated Filtering of Human Feedback Data for Aligning Text-to-Image Diffusion Models](https://proceedings.iclr.cc/paper_files/paper/2025/hash/e0c67da735023128cddefd8fc854282c-Abstract-Conference.html) (ICLR 2025)
 - [When Preferences Diverge: Aligning Diffusion Models with Minority-Aware Adaptive DPO](https://arxiv.org/abs/2503.16921) (arXiv 2025)

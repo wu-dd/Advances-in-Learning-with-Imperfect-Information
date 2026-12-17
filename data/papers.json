@@ -10749,6 +10749,15 @@
    "venue": "ICLR submission",
    "year": 2027,
    "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "noisy-preferences",
+   "title": "Offline Preference Optimization for Rectified Flow with Noise-Tracked Pairs",
+   "url": "https://icml.cc/virtual/2026/poster/64432",
+   "venue": "ICML",
+   "year": 2026,
+   "code": null
   }
  ]
 }
