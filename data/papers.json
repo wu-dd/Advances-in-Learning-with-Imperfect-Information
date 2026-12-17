@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-25",
+ "updated": "2026-12-17",
  "topics": [
   {
    "id": "pll",
@@ -6145,10 +6145,10 @@
   {
    "topic": "llm",
    "section": "noisy-verifiers",
-   "title": "Can LLMs Learn to Reason Robustly under Noisy Supervision?",
-   "url": "https://arxiv.org/abs/2604.03993",
-   "venue": "arXiv",
-   "year": 2026,
+   "title": "Can LLMs Learn to Reason Robustly under Noisy Labels?",
+   "url": "https://openreview.net/forum?id=01xQfhQPAk",
+   "venue": "ICLR submission",
+   "year": 2027,
    "code": "https://github.com/ShenzhiYang2000/OLR"
   },
   {
@@ -9093,6 +9093,1662 @@
    "venue": "ICLR",
    "year": 2025,
    "code": "https://github.com/19dx/FedLLM-Attack"
+  },
+  {
+   "topic": "pll",
+   "section": "theory-based",
+   "title": "Consistent One-vs-All Losses Robust to Misspecification of the Weak Label Transition Model",
+   "url": "https://openreview.net/forum?id=jH8P1bT8U2",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "pll",
+   "section": "noisy-label-learning",
+   "title": "Radial-Angular Geometry for Reliable Update Diagnosis in Noisy-Label Learning",
+   "url": "https://openreview.net/forum?id=ERuc5l7i70",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "pll",
+   "section": "noisy-label-learning",
+   "title": "Readiness-Aware Sample Selection for Noisy Labels with Class Imbalance",
+   "url": "https://openreview.net/forum?id=KRjwe8CvhI",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "pll",
+   "section": "noisy-label-learning",
+   "title": "GradTrack: Detecting Noisy Labels via Temporal Trajectories of Class-wise Gradient Misalignment",
+   "url": "https://openreview.net/forum?id=x43qiqLUSG",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": "https://github.com/AIML-MED/GradTrack"
+  },
+  {
+   "topic": "pll",
+   "section": "noisy-label-learning",
+   "title": "Leveraging Data Symmetries to Select an Optimal Subset of Training Data under Label Noise",
+   "url": "https://openreview.net/forum?id=cwzwMwsjQA",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "pll",
+   "section": "noisy-label-learning",
+   "title": "Memorization Is Folding: Topological Signatures of Noisy-Label Learning",
+   "url": "https://openreview.net/forum?id=ahmoHHobId",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "pll",
+   "section": "multi-label-partial-annotations",
+   "title": "Coupling Error Exploration for Incomplete Multi-View Missing Multi-Label Classification",
+   "url": "https://openreview.net/forum?id=76wocnPAme",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "pll",
+   "section": "multi-label-partial-annotations",
+   "title": "Consensus-Anchored Residual Learning for Incomplete Multi-View Multi-Label Classification",
+   "url": "https://openreview.net/forum?id=CikiwAduFB",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "pll",
+   "section": "multi-label-partial-annotations",
+   "title": "Learning from Heterogeneous Annotation Mechanisms for Unified Retinal Prediction",
+   "url": "https://openreview.net/forum?id=qmLxhIFroR",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "pll",
+   "section": "noisy-label-learning",
+   "title": "Label Provenance Learning: Modeling Where Noisy Labels Come From",
+   "url": "https://openreview.net/forum?id=YDgH69Voak",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "How Diffusion Models Memorize",
+   "url": "https://openreview.net/forum?id=2b5I5iwFrW",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "Detecting Memorization in Diffusion Models via Score Evolution",
+   "url": "https://openreview.net/forum?id=3KVTmKRBPc",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "Cyclic Denoising Reveals Ultrastable Memories in Diffusion Models",
+   "url": "https://openreview.net/forum?id=JaiESGVAVn",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "Learning the Projection onto the Data Support: Distribution Learning that Avoids Memorization",
+   "url": "https://openreview.net/forum?id=Nj1WTx7zLW",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "On the Memorization of Consistency Distillation for Diffusion Models",
+   "url": "https://openreview.net/forum?id=QhEYPYxSzC",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "Rethinking Memorization–Generalization Trade-Off in Generative Models",
+   "url": "https://openreview.net/forum?id=bYEt73s3Gs",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "Steering Away from Memorization: Reachability-Constrained Reinforcement Learning for Text-to-Image Diffusion",
+   "url": "https://openreview.net/forum?id=s8BKAZHA8D",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "Privacy Amplification Persists under Unlimited Synthetic Data Release",
+   "url": "https://openreview.net/forum?id=Ysuab2V5oE",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Beyond the Dirac Delta: Mitigating Diversity Collapse in Reinforcement Fine-Tuning for Image Generation",
+   "url": "https://openreview.net/forum?id=5EU8Z7LSE8",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": "https://github.com/NJU-RL/DRIFT"
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Rethinking Visual Reasoning in Text-to-Image Reward Modeling",
+   "url": "https://openreview.net/forum?id=NIlMvxosjw",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "TMPO: Trajectory Matching Policy Optimization for Diverse and Efficient Diffusion Alignment",
+   "url": "https://openreview.net/forum?id=TL8RqtISvt",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Auto-Rubric as Reward: From Implicit Preference to Explicit Generative Criteria",
+   "url": "https://openreview.net/forum?id=Zf9vqc7AeL",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Are we really tilting? The mechanics of reward guidance in flow and diffusion models",
+   "url": "https://openreview.net/forum?id=y7pWRezznh",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "missing-data",
+   "title": "Closing the Loop: Co-Evolving EM for Irregular Time Series Generation in Lifted Representations",
+   "url": "https://openreview.net/forum?id=5KWVTlOIK4",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": "https://github.com/azencot-group/PSLR"
+  },
+  {
+   "topic": "gen",
+   "section": "missing-data",
+   "title": "Discretizing Continuous Time Series for Imputation with Masked Diffusion Training",
+   "url": "https://openreview.net/forum?id=pKTszDf7fn",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "missing-data",
+   "title": "Continuously-Augmented Hybrid Masked Diffusion Model for Data Imputation",
+   "url": "https://openreview.net/forum?id=yXHFO8GA82",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "limited-data",
+   "title": "Self-Cleaning Diffusion Models",
+   "url": "https://openreview.net/forum?id=79S41XUgZr",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "contaminated-data",
+   "title": "Robust-by-Design Distributional Learning from Contaminated Samples",
+   "url": "https://openreview.net/forum?id=A4wtdukFKi",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "contaminated-data",
+   "title": "Train-free Data Poisoning Attack against Retrieval-augmented Diffusion Models",
+   "url": "https://openreview.net/forum?id=KHYdVtL89T",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "contaminated-data",
+   "title": "Robust Diffusion Models via Divergence-Induced Weighted Denoising",
+   "url": "https://openreview.net/forum?id=RdBtgbn9Tb",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "contaminated-data",
+   "title": "Token by Token, Compromised: Backdoor Vulnerabilities in Unified Autoregressive Models",
+   "url": "https://openreview.net/forum?id=W9D6qk9VIk",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": "https://github.com/multimodal-ai-lab/ToBAC"
+  },
+  {
+   "topic": "gen",
+   "section": "theory",
+   "title": "An exact information theory of generalization phase transitions in Bayesian diffusion models",
+   "url": "https://openreview.net/forum?id=SmybBxKaYv",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imbalanced-biased",
+   "title": "GRASP: Guided Residual Adapters with Sample-wise Partitioning",
+   "url": "https://openreview.net/forum?id=VfoRDHdZvl",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": "https://github.com/Felix-012/GRASP-LT"
+  },
+  {
+   "topic": "gen",
+   "section": "imbalanced-biased",
+   "title": "Efficient bias mitigation in T2I diffusion models using Concept Graphs",
+   "url": "https://openreview.net/forum?id=vOSMBUB46a",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "scientific-imaging",
+   "title": "Bridging the Simulation-to-Experiment Gap with Generative Models using Adversarial Distribution Alignment",
+   "url": "https://openreview.net/forum?id=ZN3nHHOt4r",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "scientific-imaging",
+   "title": "Empirical Bayes Flow Matching for Continuous Cryo-EM Heterogeneity",
+   "url": "https://openreview.net/forum?id=Zuq1PmOuVS",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "scientific-imaging",
+   "title": "Reversing the Roles of Signal and Noise: Modeling Noise in Astronomical Images without Paired Data",
+   "url": "https://openreview.net/forum?id=idM55TPMck",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "synthetic-data",
+   "title": "RADIUM: RadioActive Decay of Image-Underlaid Marks",
+   "url": "https://openreview.net/forum?id=szWfyMMMSi",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "synthetic-data",
+   "title": "Model Collapse is a Singular Complexity Trajectory",
+   "url": "https://openreview.net/forum?id=v3gGLfZguI",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "Meta-TTRL: A Metacognitive Framework for Self-Improving Test-Time Reinforcement Learning for T2I Generation in Unified Multimodal Models",
+   "url": "https://openreview.net/forum?id=FCG3whxlfW",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "corrupted-observations",
+   "title": "Learning Clean Generative Processes from Noisy Measurements",
+   "url": "https://openreview.net/forum?id=9N6imeDiHG",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "Orthogonality of Generalization and Memorization Trajectories in Diffusion Models",
+   "url": "https://openreview.net/forum?id=PGFldvKUqS",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "Early Signatures of Memorization in Diffusion Models via Basin Geometry and Cyclic Denoising",
+   "url": "https://openreview.net/forum?id=R0Pj5YX3Kn",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "Invisible Theft: Memorization-Based Client-to-Client Data Leaks in Federated Diffusion Models",
+   "url": "https://openreview.net/forum?id=UjNiMtNgR7",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "Spectral Signatures of Memorization Basins in Diffusion Trajectories",
+   "url": "https://openreview.net/forum?id=hK7GTDoH9p",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "Memorization Detection in Diffusion Models via Text Embedding Interpolation",
+   "url": "https://openreview.net/forum?id=kz4LsXfdX1",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "Beyond Named Prompts: Mitigating Direct and Indirect IP Generation via Generation-State Intervention",
+   "url": "https://openreview.net/forum?id=ndUcmJ8Zrx",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "Mastering memorization in flow-based generative models via the Moreau Envelope",
+   "url": "https://openreview.net/forum?id=nwcUf3uik4",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "From Modes to Memories: Characterizing the Scale-Space Dynamics of Diffusion Models",
+   "url": "https://openreview.net/forum?id=w54AHTqSLe",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "memorization-privacy",
+   "title": "Membership Inference for Generative Video Models",
+   "url": "https://openreview.net/forum?id=6uYPqLZOI4",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Noise-Space Reward Alignment for Few-Step Generative Models",
+   "url": "https://openreview.net/forum?id=Ul650mx1in",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "PairReFL: Pairwise Reward Feedback Learning for Diffusion Models",
+   "url": "https://openreview.net/forum?id=Xbzuq2Guj0",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "NormGuard: Reward-Preserving Norm Constraints in Flow-Matching Reinforcement Learning",
+   "url": "https://openreview.net/forum?id=lrpwOygf1b",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "synthetic-data",
+   "title": "Improving Generative Model Self-Training with Geometrically Modified Outputs",
+   "url": "https://openreview.net/forum?id=XWru3nYzAE",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "noisy-preferences",
+   "title": "Ternary Preference Optimization for Text-to-Image Generation with Noisy Human Feedback",
+   "url": "https://openreview.net/forum?id=bfkltsEDHx",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imbalanced-biased",
+   "title": "Debias Anything: Fairness with Diversity without Supervision in Diffusion Models",
+   "url": "https://openreview.net/forum?id=eX4l4K7R3c",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imbalanced-biased",
+   "title": "Bias Before Pixels: A Surrogate Framework for Auditing Demographic Bias in Text-to-Image Models",
+   "url": "https://openreview.net/forum?id=gyRJizZwIb",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imbalanced-biased",
+   "title": "LMF: Learning Minority Factors for Decomposable Minority Generation",
+   "url": "https://openreview.net/forum?id=xx3vbrJTtR",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imbalanced-biased",
+   "title": "Improving Tail-Class Diversity in Diffusion Models via Training-Free SNR-Adaptive Block Routing",
+   "url": "https://openreview.net/forum?id=zbJq1vy4sM",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "Model Immunization Beyond Condition Numbers: The Importance of Plateau Regions",
+   "url": "https://openreview.net/forum?id=2rJ1EO5eki",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": "https://github.com/minhquoc0712/BECON"
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "Fine-tuning Does Not Reach All: Uneven Safety and Knowledge Dynamics in Language Models",
+   "url": "https://openreview.net/forum?id=7MsNSkqKWp",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "Persona-Model Collapse in Emergent Misalignment",
+   "url": "https://openreview.net/forum?id=K5bBnxdnZ5",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "The Piggyback Hypothesis of Generalization: Explaining and Mitigating Emergent Misalignment",
+   "url": "https://openreview.net/forum?id=QcDWdHgd06",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "Conditional misalignment: common interventions can hide emergent misalignment behind contextual triggers",
+   "url": "https://openreview.net/forum?id=bZlqpkQW7o",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "Examining the Impact of Data and Training Methods on Emergent and Subliminal Misalignment",
+   "url": "https://openreview.net/forum?id=kez5eKP7QS",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "Alignment Dynamics in LLM Fine-Tuning",
+   "url": "https://openreview.net/forum?id=iRH7xi46GH",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "(Mis)generalization of Helpful-Only Fine-Tuning",
+   "url": "https://openreview.net/forum?id=F37WYmfO6k",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "GradShield: Alignment Preserving Finetuning",
+   "url": "https://openreview.net/forum?id=dQFVIxjyvV",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "Innocuous-Seeming Data, Latent Ideology: Ideological Generalisation in Finetuned LLMs",
+   "url": "https://openreview.net/forum?id=wYDEd2wtpL",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "OASIS: Online Adaptive Steering for In-Training Safety of LLMs",
+   "url": "https://openreview.net/forum?id=5idvmMr6r1",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "When Safety Becomes An Outlier: Understanding the Retention of LLM Safety Behaviors",
+   "url": "https://openreview.net/forum?id=b28qPD14np",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale",
+   "url": "https://openreview.net/forum?id=365IqezUUl",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "Gradient Routing Localizes and Removes Unintended Behaviors in RL",
+   "url": "https://openreview.net/forum?id=Mc1ip92n6o",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "Prompt Optimization Makes Reward Hacking Legible",
+   "url": "https://openreview.net/forum?id=ZPxaGH2zIv",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "IFDECORATOR: Wrapping Instruction Following Reinforcement Learning with Verifiable Rewards",
+   "url": "https://openreview.net/forum?id=vEcdUTiDxm",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": "https://github.com/guox18/IFDecorator"
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "Receptivity and Resistance: Factual Sycophancy Across Post-Training",
+   "url": "https://openreview.net/forum?id=IUAXqLsMTC",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "SuperSycophantic: Stress-Testing Frontier LLMs from Single- to Multi-Turn Sycophancy",
+   "url": "https://openreview.net/forum?id=v2ZJiUHkC6",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-teacher",
+   "title": "Subliminal Learning as Trait-Direction Drift: A Mechanism and Targeted Control under SFT Distillation",
+   "url": "https://openreview.net/forum?id=B3eilxnBkK",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-teacher",
+   "title": "Your Teacher Can’t Help You Here: Combating Supervision Fidelity Decay in On-Policy Distillation",
+   "url": "https://openreview.net/forum?id=FKhBVYNfpr",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-teacher",
+   "title": "Subliminal Transfer of Unsafe Behaviors in AI Agent Distillation",
+   "url": "https://openreview.net/forum?id=Jk4Gr2aX9Y",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-teacher",
+   "title": "The Many Faces of On-Policy Distillation: Pitfalls, Mechanisms, and Fixes",
+   "url": "https://openreview.net/forum?id=OCD8O5lBRt",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-teacher",
+   "title": "Subliminal Learning Is Steering Vector Distillation",
+   "url": "https://openreview.net/forum?id=HTU3jyiPs0",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "poisoned-feedback",
+   "title": "Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples",
+   "url": "https://openreview.net/forum?id=BxdDYMEfcZ",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "poisoned-feedback",
+   "title": "CSO-LLM: Class Subspace Orthogonalization for Post-Training Backdoor Detection and Trigger Inversion in LLMs",
+   "url": "https://openreview.net/forum?id=IkSweNEars",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "poisoned-feedback",
+   "title": "FloatDoor: Platform triggered Backdoors in LLMs",
+   "url": "https://openreview.net/forum?id=JXCNATN5cG",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "poisoned-feedback",
+   "title": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
+   "url": "https://openreview.net/forum?id=oGkR8QUVmY",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "corruption-robust",
+   "title": "Backdoor Purification for LoRA-Tuned LLMs via Null-Space Projection",
+   "url": "https://openreview.net/forum?id=NAtwr6xj7t",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "corruption-robust",
+   "title": "Backdoor Containment via Expert Quarantine and Shutdown in LLMs",
+   "url": "https://openreview.net/forum?id=q7PGR1UITf",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "weak-to-strong",
+   "title": "Measuring Weak-to-Strong Legibility of Reasoning Models",
+   "url": "https://openreview.net/forum?id=IR4nD1PK12",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "weak-to-strong",
+   "title": "Calibration without Ground Truth",
+   "url": "https://openreview.net/forum?id=STxXui2w7z",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "theory",
+   "title": "Theoretical Limits of Language Model Alignment",
+   "url": "https://openreview.net/forum?id=KCwm0j2Hii",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "theory",
+   "title": "An Axiomatic Analysis of DPO and NLHF as Reference-Dependent Probabilistic Voting Rules",
+   "url": "https://openreview.net/forum?id=U33O5GzkG8",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "theory",
+   "title": "When Are Compositional Problems Learnable from Verifiable Rewards?",
+   "url": "https://openreview.net/forum?id=dJ8kBICHqU",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "theory",
+   "title": "Algorithmic Impact Reveals the Hidden Social Choice Structure of Alignment",
+   "url": "https://openreview.net/forum?id=dnysHFYeGx",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "theory",
+   "title": "Outcome-Based RL Provably Leads Transformers to Reason, but Only With the Right Data",
+   "url": "https://openreview.net/forum?id=ctcKsexBkZ",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-preferences",
+   "title": "TPO: Tri-level Distributionally Robust Learning for OOD Direct Preference Optimization",
+   "url": "https://openreview.net/forum?id=NkyrJPNzft",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-preferences",
+   "title": "Are Easier or Harder Examples Better? Rethinking Data Selection for Reward Models and Preference Optimization",
+   "url": "https://openreview.net/forum?id=ZVpkdTlkIZ",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-preferences",
+   "title": "When Scores Conflict with Preferences: Pre-Alignment Diagnosis and Adaptive Correction of Constraint Drift in DPO",
+   "url": "https://openreview.net/forum?id=bFc8A2Irjf",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-uncertainty",
+   "title": "S2T-RLHF: Hierarchical Credit Assignment for Stable Preference-Based RLHF",
+   "url": "https://openreview.net/forum?id=s0T8MQbeRk",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-ai-feedback",
+   "title": "The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge",
+   "url": "https://openreview.net/forum?id=NmRNfA31p3",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-ai-feedback",
+   "title": "AdvJudge-Zero: Binary Decision Flips in LLM-as-a-Judge via Adversarial Control Tokens",
+   "url": "https://openreview.net/forum?id=hIXruOAir7",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-ai-feedback",
+   "title": "BayesJudge: Uncertainty-Aware Bayesian Meta-Evaluation of Human and LLM Judgments",
+   "url": "https://openreview.net/forum?id=wxiKp62nSu",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": "https://github.com/Killerofthecard/BayesJudge"
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-ai-feedback",
+   "title": "Auditing the Judge: Human-Derived Bias Discovery, Quantification, and Mitigation in LLM Judges",
+   "url": "https://openreview.net/forum?id=JDZWX9hyyq",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-ai-feedback",
+   "title": "Verifying Agents in Rubric-Graded Environments",
+   "url": "https://openreview.net/forum?id=08X5C49LWf",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-verifiers",
+   "title": "LLM-as-a-Tutor: Policy-Aware Prompt Adaptation for Non-Verifiable RL",
+   "url": "https://openreview.net/forum?id=hKGWL5CWJn",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-verifiers",
+   "title": "Tail Competition Explains Scaling in Best-of-N Sampling with Imperfect Judges",
+   "url": "https://openreview.net/forum?id=g0h3FQFGch",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-verifiers",
+   "title": "Can LLMs Reliably Grade Olympiad Proofs? A Controlled Study of Mathematical Verification with LLMs",
+   "url": "https://openreview.net/forum?id=Ln6SxXlGAj",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": "https://github.com/aziksh-ospanov/TROJAN"
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-verifiers",
+   "title": "Selected-Tail Reliability in Verifier-Guided Best-of-N Inference",
+   "url": "https://openreview.net/forum?id=2A1ozLhi9p",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "ambiguous-preferences",
+   "title": "Back to Blackwell: Closing the Loop on Intransitivity in Multi-Objective Preference Fine-Tuning",
+   "url": "https://openreview.net/forum?id=y6JzBUPPdU",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "label-free-rl",
+   "title": "AdaPO: Towards Principled Efficient Rollout Allocation in Test-Time Training",
+   "url": "https://openreview.net/forum?id=VhEkh5UxQR",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": "https://github.com/GeometricMLMechanism/AdaPO"
+  },
+  {
+   "topic": "llm",
+   "section": "label-free-rl",
+   "title": "Coherence Mechanisms for Provable Self-Improvement",
+   "url": "https://openreview.net/forum?id=fp0D7ypA3g",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "label-free-rl",
+   "title": "VI-CuRL: Stabilizing Verifier-Independent RL Reasoning via Confidence-Guided Variance Reduction",
+   "url": "https://openreview.net/forum?id=9JXekpggtg",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "partial-supervision",
+   "title": "SPRM: From Cooperative Games to Marginal-Contribution Process Reward Modeling",
+   "url": "https://openreview.net/forum?id=o6rESNXJwW",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": "https://github.com/by0214/sprm-open"
+  },
+  {
+   "topic": "llm",
+   "section": "pseudo-labels",
+   "title": "ABC-Align: Prediction-Powered Alignment with Adaptive Bias Control",
+   "url": "https://openreview.net/forum?id=ymfnBICWLI",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-trajectories",
+   "title": "Bilevel Optimization of Synthetic Trajectories for Multi-Turn LLM Fine-Tuning",
+   "url": "https://openreview.net/forum?id=7kLOx2KkF4",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-trajectories",
+   "title": "AgentBrew: Offline Tool-Use Agent Learning from Raw Real-World Trajectories",
+   "url": "https://openreview.net/forum?id=yPSKli19Mm",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "pll",
+   "section": "noisy-label-learning",
+   "title": "Optimal Transport Reweighting for Robust Learning under Spurious Correlations and Label Noise",
+   "url": "https://openreview.net/forum?id=s2EZiHa9PF",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-prm",
+   "title": "Learning When to Edit: Improving Process Verification through Calibration",
+   "url": "https://openreview.net/forum?id=2rDXHBYR9W",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-prm",
+   "title": "Do Process Reward Models Fail to Detect Errors, or Fail to Decide? A Controlled Study of Operating Points",
+   "url": "https://openreview.net/forum?id=NzRJ3C97oF",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "Information-Aligned Preference Optimization for Direct Preference Learning",
+   "url": "https://openreview.net/forum?id=0rpYxbJGn7",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "Diagnosing and Correcting Reward Hacking in Verifiable Instruction Following",
+   "url": "https://openreview.net/forum?id=9Ou6wrydAL",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry",
+   "url": "https://openreview.net/forum?id=WSwBqWifkx",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "Mitigating Reward Hacking in Realistic Scenarios through Representation Engineering",
+   "url": "https://openreview.net/forum?id=mdfPmiv7f7",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "Scoring Higher, Answering Worse: Mitigating Reward Hacking in Rubric-Based RL via Protocol-Level Rubrics",
+   "url": "https://openreview.net/forum?id=hNBtS0z51X",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning",
+   "url": "https://openreview.net/forum?id=x1NU8zqn5u",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "Can You Trust Your Preference Models? Stackelberg Games for Alignment",
+   "url": "https://openreview.net/forum?id=S2DezbHPhP",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "General Preference Reinforcement Learning",
+   "url": "https://openreview.net/forum?id=YRM6WOgIGb",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "Revisiting Scaling Laws for Reward Optimization",
+   "url": "https://openreview.net/forum?id=CwOUM2ZHcN",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "The Strong, weak and benign Goodhart's law: An independence-free and paradigm-agnostic formalisation",
+   "url": "https://openreview.net/forum?id=Nv8es4jEv9",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "When Errors Can Be Beneficial: A Categorization of Imperfect Rewards for Policy Gradient",
+   "url": "https://openreview.net/forum?id=vG3R1VKEtX",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "RubricArmor: Adversarial Evolution Improves LLM-Based Rubric Generation",
+   "url": "https://openreview.net/forum?id=q27c1fw7O9",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "reward-hacking",
+   "title": "Reward Misspecification Degrades Chain-of-Thought Monitorability",
+   "url": "https://openreview.net/forum?id=l0SF216FM3",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "Technique Awareness as an Alignment Risk: Model Familiarity with Inoculation Prompting Amplifies Natural Emergent Misalignment",
+   "url": "https://openreview.net/forum?id=4Mg0HWnNSL",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "One Patch Fits All: Optimizing Universal Safety Patches for Fine-tuned LLMs",
+   "url": "https://openreview.net/forum?id=6ZdRmR5sxG",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "ASCENT: First-Order Optimal Fine-Tuning with Recalibration for Safety--Utility Co-Enhancement",
+   "url": "https://openreview.net/forum?id=6mOJW1VvOu",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "When Safety Fails Collectively: Robust Alignment Against Harmful Fine-Tuning via Joint Weight Perturbations",
+   "url": "https://openreview.net/forum?id=CRHLdRAVgK",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "AlignLock: Align and Freeze Safety-Critical Layers for Robust LLM Fine-Tuning",
+   "url": "https://openreview.net/forum?id=FsMaAZOsLq",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "DETER: Suppression During Pretraining for Tamper Resistance",
+   "url": "https://openreview.net/forum?id=knv4wu3JP5",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "Intent Heads Build the Path to Emergent Misalignment Before Fine-Tuning",
+   "url": "https://openreview.net/forum?id=wcwqo27HIQ",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "Safety Risk of Fine-Tuning Data Is Not a Property of the Sample Alone",
+   "url": "https://openreview.net/forum?id=Jo6U0y2omr",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "Mass Producing Training Data with Surprising Side Effects",
+   "url": "https://openreview.net/forum?id=2tazO2bYY3",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "harmful-fine-tuning",
+   "title": "Alignment Forecasting: Predicting Misalignment From Training Data",
+   "url": "https://openreview.net/forum?id=ME9fL9xjfe",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-ai-feedback",
+   "title": "JudgeProfile: Understanding and Steering Subjectivity in LLM Judges",
+   "url": "https://openreview.net/forum?id=AeTWiBS8XU",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-ai-feedback",
+   "title": "AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators",
+   "url": "https://openreview.net/forum?id=RUeuVDvSod",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-ai-feedback",
+   "title": "More Convincing, Not More Correct: Self-Play Reward Hacking of Reference-Free LLM Judges",
+   "url": "https://openreview.net/forum?id=Lpxn7lc6Dz",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-ai-feedback",
+   "title": "Heads Take Sides: Imbalanced Static Voting in Unfair LLM Judges",
+   "url": "https://openreview.net/forum?id=lbdjOpFBze",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-ai-feedback",
+   "title": "When Random Number Choices Break Confidence: Restoring Reliability in LLM Judgment Guarantee",
+   "url": "https://openreview.net/forum?id=8QDDA81MPr",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "synthetic-data",
+   "title": "Rewriting Scaling Laws for Synthetic Data with Compute and Data Constraints",
+   "url": "https://openreview.net/forum?id=6Pk3ygy5Aw",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "weak-to-strong",
+   "title": "Weak-to-Strong On-Policy Distillation",
+   "url": "https://openreview.net/forum?id=CS0Sx3gpKP",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "weak-to-strong",
+   "title": "Eliciting Weak-to-Strong Generalization with On-Policy Reverse Distillation",
+   "url": "https://openreview.net/forum?id=rcTBR9J06T",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "weak-to-strong",
+   "title": "Learning Where and How to Train from Model History: Supervised Fine-Tuning with Historical States",
+   "url": "https://openreview.net/forum?id=ZyXX3b9AYN",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-teacher",
+   "title": "On the off-policy teacher in On-Policy Distillation",
+   "url": "https://openreview.net/forum?id=BBazok7QP3",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-teacher",
+   "title": "Does On-Policy Distillation Really Distill? From Noisy Teacher to Self-Improvement",
+   "url": "https://openreview.net/forum?id=kEggqPr5Wc",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-teacher",
+   "title": "Do As I Do, Not As I Say - On-Policy Distillation Inherits the Teacher in Vision-Language Models",
+   "url": "https://openreview.net/forum?id=yjW1FRFDrN",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-teacher",
+   "title": "Whom Should a Student Trust? Unsupervised Reliability Estimation for Multi-Teacher Distillation",
+   "url": "https://openreview.net/forum?id=mlIb0gn3DJ",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-teacher",
+   "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+   "url": "https://openreview.net/forum?id=NVwYWdQv9b",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-teacher",
+   "title": "On-Policy Self-Distillation with Sampled Demonstrations Reduces Output Diversity",
+   "url": "https://openreview.net/forum?id=YrFQfNdCBC",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-teacher",
+   "title": "Defence against the dark arts of distillation: Unsupervised discovery of subliminal learning",
+   "url": "https://openreview.net/forum?id=ONzfXsihD3",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "poisoned-feedback",
+   "title": "Homeopathic Learning: Diluting poisoned data can strengthen the behaviour it transmits",
+   "url": "https://openreview.net/forum?id=DhZoJjdjzK",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "poisoned-feedback",
+   "title": "Pick Your Poison: Learning to Select Poison Sets for Stronger LLM Backdoor Attacks",
+   "url": "https://openreview.net/forum?id=Dmh1NL7Nes",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "poisoned-feedback",
+   "title": "Echo Poisoning: Feedback-Amplified Attacks in On-Policy Distillation",
+   "url": "https://openreview.net/forum?id=DzqjXJUOtD",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "poisoned-feedback",
+   "title": "Regularization Amplifies Subliminal Learning",
+   "url": "https://openreview.net/forum?id=RQVfKLuzYb",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "poisoned-feedback",
+   "title": "FTTrap: Downstream Fine-Tuning Walks into a Backdoor Trap",
+   "url": "https://openreview.net/forum?id=yg0Wa2OH5s",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "corruption-robust",
+   "title": "From Dueling Bandits to Episodic MDPs: Learning with Adversarial Preference Feedback",
+   "url": "https://openreview.net/forum?id=DTySOElXfw",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-preferences",
+   "title": "Beyond Selection: Recycling Noisy Real-World Preference Data for Post-Training",
+   "url": "https://openreview.net/forum?id=cBsfDpH5EP",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "ambiguous-preferences",
+   "title": "Robust Nash Learning from Human Feedback against Preference Uncertainty",
+   "url": "https://openreview.net/forum?id=gBfKH31uj0",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "ambiguous-preferences",
+   "title": "CO-OIPO: Coverage-Optimized Online IPO for Process Rewards under Intransitive Preferences",
+   "url": "https://openreview.net/forum?id=NUv6o17T6r",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "ambiguous-preferences",
+   "title": "Robust Preference Alignment under Shifting Preference Distributions",
+   "url": "https://openreview.net/forum?id=X1q8AF6kiW",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "partial-supervision",
+   "title": "Inducing Process Supervision from Outcome-Only Reinforcement Learning",
+   "url": "https://openreview.net/forum?id=YMcnBtdhGJ",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "partial-supervision",
+   "title": "Learning Process Rewards via Reasoning State Propagation",
+   "url": "https://openreview.net/forum?id=AFFYDV3onB",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "partial-supervision",
+   "title": "When Self-Belief Misleads: Active Label Acquisition for Reinforcement Learning with Verifiable Rewards",
+   "url": "https://openreview.net/forum?id=gTmAU56bNb",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "noisy-verifiers",
+   "title": "Better Policies, Worse Verifier Audits",
+   "url": "https://openreview.net/forum?id=wScns4xdaT",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "flawed-reasoning-data",
+   "title": "Correct Answers, Invalid Traces: What Verifiable Grade-School Math Reveals About Chain-of-Thought Traces",
+   "url": "https://openreview.net/forum?id=Cx5GsIJgpZ",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-trajectories",
+   "title": "The Wisdom of Wrong Crowds: Learning from Disagreement Among Failed Rollouts",
+   "url": "https://openreview.net/forum?id=eDtO9di9ih",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-trajectories",
+   "title": "Vh-gpo: Verified Handoff for LLM AGENT Reinforcement Learning",
+   "url": "https://openreview.net/forum?id=x8xC02yO8n",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-trajectories",
+   "title": "TrajFix: Correcting Failed Trajectories to Scale Verifiable Software-Engineering Data",
+   "url": "https://openreview.net/forum?id=sU2zvAm0va",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "imperfect-trajectories",
+   "title": "Shockingly Simple Self-retrospection Improves Agentic Models Without RL",
+   "url": "https://openreview.net/forum?id=fcQaMnBdzB",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "weak-preference-supervision",
+   "title": "Critic-Grounded Online Fine-Tuning with Active Preference Elicitation",
+   "url": "https://openreview.net/forum?id=n5Cz9BxMXc",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "weak-preference-supervision",
+   "title": "Towards Optimality in Active Preference Learning",
+   "url": "https://openreview.net/forum?id=tQuX3vHnVe",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "theory",
+   "title": "Non-vacuous Generalization Bounds for Reinforcement Learning with Verifiable Rewards",
+   "url": "https://openreview.net/forum?id=U3tUQMooJO",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "theory",
+   "title": "Learning without Overwriting: A Theory of Self-Distillation and Supervised Fine-Tuning in Continual Reasoning",
+   "url": "https://openreview.net/forum?id=zQnQL2xLJ9",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "theory",
+   "title": "Is Preventing Model Distillation Possible? A Theoretical Perspective",
+   "url": "https://openreview.net/forum?id=ClRV6QBTCx",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "llm",
+   "section": "theory",
+   "title": "RLHF without Reward Clipping: Near-Optimal Distortion at Every KL Budget",
+   "url": "https://openreview.net/forum?id=PlspL3L46i",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "pll",
+   "section": "noisy-label-learning",
+   "title": "DeDD: Decontaminating Dataset Distillation under Label Noise",
+   "url": "https://openreview.net/forum?id=amw8EFJkWp",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
   }
  ]
 }

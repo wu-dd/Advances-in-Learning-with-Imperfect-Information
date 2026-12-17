@@ -1,7 +1,7 @@
 # Generative Modeling with Imperfect Information
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
-<img src="https://img.shields.io/badge/Contributions-Welcome-278ea5" alt="Contrib"/> <img src="https://img.shields.io/badge/Number%20of%20Items-183-FF6F00" alt="PaperNum"/>
+<img src="https://img.shields.io/badge/Contributions-Welcome-278ea5" alt="Contrib"/> <img src="https://img.shields.io/badge/Number%20of%20Items-232-FF6F00" alt="PaperNum"/>
 
 A curated list of recent papers (2024 – now) on **generative modeling with imperfect information**, with a focus on **image generation**.
 
@@ -11,9 +11,10 @@ Papers are from top conferences and journals; a few recent, notable arXiv prepri
 
 This list is part of [Advances in Learning with Imperfect Information](./README.md), curated and maintained by [Dong-Dong Wu](https://wu-dd.github.io/). You can also [browse, search and filter it online](https://wu-dd.github.io/Advances-in-Learning-with-Imperfect-Information/#gen). Suggestions are welcome by email.
 
-+ :octocat: Code (113 papers have official code)
++ :octocat: Code (117 papers have official code)
 
 ## Latest Updates
++ [2026/12/17] Added 30 NeurIPS 2026 papers and 19 high-scoring ICLR 2027 submissions (average rating ≥ 3.0 on the 1–4 scale): memorization and privacy in diffusion models, imperfect rewards for diffusion/flow alignment, imputation of missing data, contaminated and poisoned training data, long-tail and biased generation, scientific imaging, synthetic-data collapse. ICLR 2027 submissions are under review and are marked *ICLR submission 2027*.
 + [2026/10/25] First release.
 
 <!-- papers:start -->
@@ -49,6 +50,7 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Learning from Corrupted / Noisy Observations</u>
 
+- [Learning Clean Generative Processes from Noisy Measurements](https://openreview.net/forum?id=9N6imeDiHG) (ICLR submission 2027)
 - [Generative Modeling from Black-box Corruptions via Self-Consistent Stochastic Interpolants](https://proceedings.iclr.cc/paper_files/paper/2026/hash/aa482e630a0fe3153b7ab3d09950c71f-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/modichirag/SCSI)
 - [SFBD-OMNI: Bridge Models for Lossy Measurement Restoration with Limited Clean Samples](https://proceedings.iclr.cc/paper_files/paper/2026/hash/bbe0acd1ad5cf41bb87a484992a70cbd-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/watml/SFBD-omni)
 - [Normalization-equivariant Diffusion Models: Learning Posterior Samplers From Noisy And Partial Measurements](https://openreview.net/forum?id=Xwxz41eYE6) (ICML 2026) [:octocat:](https://github.com/blevac/NormEQ-Diff)
@@ -92,6 +94,9 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [S3-PnP: Plug-and-Play Denoising for Scientific Imaging with Self-Supervised Score Priors](https://arxiv.org/abs/2610.18458) (arXiv 2026)
 - [Hyperspectral Diffusion Equivariant Imaging (HyDiff-EI): A Self-supervised Framework for Hyperspectral Image Inpainting](https://arxiv.org/abs/2608.26812) (arXiv 2026)
 - [Ambient Physics: Training Neural PDE Solvers with Partial Observations](https://icml.cc/virtual/2026/72595) (ICML 2026)
+- [Bridging the Simulation-to-Experiment Gap with Generative Models using Adversarial Distribution Alignment](https://openreview.net/forum?id=ZN3nHHOt4r) (NeurIPS 2026)
+- [Empirical Bayes Flow Matching for Continuous Cryo-EM Heterogeneity](https://openreview.net/forum?id=Zuq1PmOuVS) (NeurIPS 2026)
+- [Reversing the Roles of Signal and Noise: Modeling Noise in Astronomical Images without Paired Data](https://openreview.net/forum?id=idM55TPMck) (NeurIPS 2026)
 - [A Data-Driven Prism: Multi-View Source Separation with Diffusion Model Priors](https://neurips.cc/virtual/2025/poster/119352) (NeurIPS 2025) [:octocat:](https://github.com/swagnercarena/ddprism)
 - [Self-supervised Axial Super-Resolution for Volume Microscopy via Diffusion-Guided Structure Distillation](https://papers.miccai.org/miccai-2025/0814-Paper2453.html) (MICCAI 2025) [:octocat:](https://github.com/hmzawz2/D2R-models)
 - [CryoDRGN-AI: Neural Ab Initio Reconstruction of Challenging Cryo-EM and Cryo-ET Datasets](https://doi.org/10.1038/s41592-025-02720-4) (Nature Methods 2025) [:octocat:](https://github.com/ml-struct-bio/drgnai)
@@ -112,6 +117,9 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [Incomplete Data, Complete Dynamics: A Diffusion Approach](https://proceedings.iclr.cc/paper_files/paper/2026/hash/123a18dfd821c8b440f42a00a27648d6-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/LOGO-CUHKSZ/incomplete-data-complete-dynamics)
 - [MissPath-FM: Flow Matching with Structured Priors for Partially Observed Time Series](https://openreview.net/forum?id=buaI29jMAk) (NeurIPS 2026) [:octocat:](https://github.com/zgp110/misspath-fm)
 - [Learning What Not to Impute: An Uncertainty-Aware Diffusion Framework for Meaningful Missingness](https://openreview.net/forum?id=CWRww54NWF) (NeurIPS 2026) [:octocat:](https://github.com/lxzhang1/Diff-Joint)
+- [Closing the Loop: Co-Evolving EM for Irregular Time Series Generation in Lifted Representations](https://openreview.net/forum?id=5KWVTlOIK4) (NeurIPS 2026) [:octocat:](https://github.com/azencot-group/PSLR)
+- [Discretizing Continuous Time Series for Imputation with Masked Diffusion Training](https://openreview.net/forum?id=pKTszDf7fn) (NeurIPS 2026)
+- [Continuously-Augmented Hybrid Masked Diffusion Model for Data Imputation](https://openreview.net/forum?id=yXHFO8GA82) (NeurIPS 2026)
 - [MissScore: High-Order Score Estimation in the Presence of Missing Data](https://proceedings.mlr.press/v267/liu25aa.html) (ICML 2025)
 - [Score Matching with Missing Data](https://proceedings.mlr.press/v267/givens25a.html) (ICML 2025) [:octocat:](https://github.com/joshgivens/ScoreMatchingwithMissingData)
 - [DiffPuter: Empowering Diffusion Models for Missing Data Imputation](https://proceedings.iclr.cc/paper_files/paper/2025/hash/9e2ad37b8899366767df9319efc6f4de-Abstract-Conference.html) (ICLR 2025) [:octocat:](https://github.com/hengruizhang98/DiffPuter)
@@ -122,6 +130,10 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 ### <u>Contaminated, Outlier & Harmful Data</u>
 
 - [Why Adversarially Train Diffusion Models?](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5a5ddf0ab751861025c00700093c5677-Abstract-Conference.html) (ICLR 2026)
+- [Robust-by-Design Distributional Learning from Contaminated Samples](https://openreview.net/forum?id=A4wtdukFKi) (NeurIPS 2026)
+- [Train-free Data Poisoning Attack against Retrieval-augmented Diffusion Models](https://openreview.net/forum?id=KHYdVtL89T) (NeurIPS 2026)
+- [Robust Diffusion Models via Divergence-Induced Weighted Denoising](https://openreview.net/forum?id=RdBtgbn9Tb) (NeurIPS 2026)
+- [Token by Token, Compromised: Backdoor Vulnerabilities in Unified Autoregressive Models](https://openreview.net/forum?id=W9D6qk9VIk) (NeurIPS 2026) [:octocat:](https://github.com/multimodal-ai-lab/ToBAC)
 - [Robust Score Matching](https://proceedings.mlr.press/v258/schwank25a.html) (AISTATS 2025) [:octocat:](https://gitlab.lrz.de/robust_score_matching/reproducibility)
 - [A High-Quality Robust Diffusion Framework for Corrupted Dataset](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/11188_ECCV_2024_paper.php) (ECCV 2024) [:octocat:](https://github.com/VinAIResearch/RDUOT)
 - [Turning Waste into Wealth: Leveraging Low-Quality Samples for Enhancing Continuous Conditional Generative Adversarial Networks](https://ojs.aaai.org/index.php/AAAI/article/view/29065) (AAAI 2024) [:octocat:](https://github.com/UBCDingXin/Dual-NDA)
@@ -132,12 +144,18 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Imbalanced, Long-Tailed & Biased Data</u>
 
+- [Debias Anything: Fairness with Diversity without Supervision in Diffusion Models](https://openreview.net/forum?id=eX4l4K7R3c) (ICLR submission 2027)
+- [Bias Before Pixels: A Surrogate Framework for Auditing Demographic Bias in Text-to-Image Models](https://openreview.net/forum?id=gyRJizZwIb) (ICLR submission 2027)
+- [LMF: Learning Minority Factors for Decomposable Minority Generation](https://openreview.net/forum?id=xx3vbrJTtR) (ICLR submission 2027)
+- [Improving Tail-Class Diversity in Diffusion Models via Training-Free SNR-Adaptive Block Routing](https://openreview.net/forum?id=zbJq1vy4sM) (ICLR submission 2027)
 - [Reweighted Flow Matching via Unbalanced Optimal Transport for Label-free Long-tailed Generation](https://openreview.net/forum?id=Z0OhxD9sBT) (NeurIPS 2026)
 - [Stay Fair! Ensuring Group Fairness in Diffusion Models Across Guidance Scales](https://openreview.net/forum?id=tIDWhFyqX7) (NeurIPS 2026)
 - [The Interplay of Data Structure and Imbalance in the Learning Dynamics of Diffusion Models](https://openreview.net/forum?id=3xmpzYAkAo) (NeurIPS 2026)
 - [Beyond Generative Priors: Minority Sampling with JEPA-Guided Diffusion](https://proceedings.mlr.press/v306/park26z.html) (ICML 2026) [:octocat:](https://github.com/soobin-um/jepa-guidance)
 - [Equalized Generative Treatment: Matching f-divergences for Fairness in Generative Models](https://proceedings.mlr.press/v306/verine26a.html) (ICML 2026)
 - [Improving Diffusion Models for Class-imbalanced Training Data via Capacity Manipulation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/75c411b0a06fa9e78f2a516b57b2ce62-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/Feng-Hong/ImbDiff-CM)
+- [GRASP: Guided Residual Adapters with Sample-wise Partitioning](https://openreview.net/forum?id=VfoRDHdZvl) (NeurIPS 2026) [:octocat:](https://github.com/Felix-012/GRASP-LT)
+- [Efficient bias mitigation in T2I diffusion models using Concept Graphs](https://openreview.net/forum?id=vOSMBUB46a) (NeurIPS 2026)
 - [CORAL: Disentangling Latent Representations in Long-Tailed Diffusion](https://proceedings.neurips.cc/paper_files/paper/2025/hash/a32539cb16274581a17e679f6046f4bf-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/SankarLab/coral-lt-diffusion)
 - [PoGDiff: Product-of-Gaussians Diffusion Models for Imbalanced Text-to-Image Generation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/ca03ccaf61b63cf3ee5de18140f5885b-Abstract-Conference.html) (NeurIPS 2025)
 - [Principled Long-Tailed Generative Modeling via Diffusion Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/9ff5493d7d4a4b4002d67738237abd5b-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/pranoydas51/IGD-ML)
@@ -164,6 +182,7 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 - [WILD-Diffusion: A WDRO Inspired Training Method for Diffusion Models under Limited Data](https://proceedings.iclr.cc/paper_files/paper/2026/hash/9f709622912e87f8d84bffb097ae5503-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/USTC-DIAG-LAB/Wild-Diffusion)
 - [SAR-DisentDM: A Semantic-Disentangled Diffusion Model for Limited-Data SAR Image Synthesis](https://ojs.aaai.org/index.php/AAAI/article/view/38165) (AAAI 2026)
+- [Self-Cleaning Diffusion Models](https://openreview.net/forum?id=79S41XUgZr) (NeurIPS 2026)
 - [Re-GAN: Data-Efficient GANs Training via Architectural Reconfiguration](https://doi.org/10.1109/TPAMI.2025.3590650) (TPAMI 2025) [:octocat:](https://github.com/IntellicentAI-Lab/Re-GAN)
 - [Training Diffusion-based Generative Models with Limited Data](https://proceedings.mlr.press/v267/zhang25z.html) (ICML 2025) [:octocat:](https://github.com/zzhang05/LD-Diffusion)
 - [Improving the Training of Data-Efficient GANs via Quality Aware Dynamic Discriminator Rejection Sampling](https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_Improving_the_Training_of_Data-Efficient_GANs_via_Quality_Aware_Dynamic_CVPR_2025_paper.html) (CVPR 2025) [:octocat:](https://github.com/zzhang05/QADDRS)
@@ -180,6 +199,7 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Synthetic Data & Model Collapse</u>
 
+- [Improving Generative Model Self-Training with Geometrically Modified Outputs](https://openreview.net/forum?id=XWru3nYzAE) (ICLR submission 2027)
 - [Recursively Trained Diffusion Models: Limiting Collapse Distribution and Spectral Characterization](https://openreview.net/forum?id=TX42ZoaFHi) (NeurIPS 2026)
 - [Self-Consuming Generative Models with Co-Evolving Human Preferences](https://openreview.net/forum?id=tsXMIKjzrO) (NeurIPS 2026) [:octocat:](https://github.com/osu-srml/Model-Reward-Coevolution)
 - [Stability and Diversity of Networked Self-Consuming Generative Ecosystems](https://openreview.net/forum?id=Mq8Ixa9IkT) (NeurIPS 2026)
@@ -191,6 +211,8 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [Neon: Negative Extrapolation From Self-Training Improves Image Generation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a9456f2962b306f99be4a0f99448df4b-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/VITA-Group/Neon)
 - [What happens when generative AI models train recursively on each others' outputs?](https://proceedings.iclr.cc/paper_files/paper/2026/hash/e5e38389c8c21a151ea898f877be9f6c-Abstract-Conference.html) (ICLR 2026)
 - [Stabilizing Self-Consuming Diffusion Models with Latent Space Filtering](https://ojs.aaai.org/index.php/AAAI/article/view/39067) (AAAI 2026) [:octocat:](https://github.com/osu-srml/Latent-Space-Filtering)
+- [RADIUM: RadioActive Decay of Image-Underlaid Marks](https://openreview.net/forum?id=szWfyMMMSi) (NeurIPS 2026)
+- [Model Collapse is a Singular Complexity Trajectory](https://openreview.net/forum?id=v3gGLfZguI) (NeurIPS 2026)
 - [A Closer Look at Model Collapse: From a Generalization-to-Memorization Perspective](https://proceedings.neurips.cc/paper_files/paper/2025/hash/39d3b980155d3d52613e412b018004a4-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/shilianghe007/Model_Collapse)
 - [Self-Verification Provably Prevents Model Collapse in Recursive Synthetic Training](https://proceedings.neurips.cc/paper_files/paper/2025/hash/3380e8116452e0efbf36f35d95e88c94-Abstract-Conference.html) (NeurIPS 2025)
 - [Collapse or Thrive: Perils and Promises of Synthetic Data in a Self-Generating World](https://proceedings.mlr.press/v267/kazdan25a.html) (ICML 2025) [:octocat:](https://github.com/RylanSchaeffer/KoyejoLab-Collapse-or-Thrive)
@@ -257,6 +279,7 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Noisy Preferences</u>
 
+- [Ternary Preference Optimization for Text-to-Image Generation with Noisy Human Feedback](https://openreview.net/forum?id=bfkltsEDHx) (ICLR submission 2027)
 - [Debiased DPO for Diffusion Models](https://openreview.net/forum?id=mVm3paaO7B) (NeurIPS 2026)
 - [When Preference Labels Fall Short: Aligning Diffusion Models from Real Data](https://openreview.net/forum?id=KyAEhJSyEC) (ICML 2026) [:octocat:](https://github.com/Cwyxx/RealAlign)
 - [CRAFT: Aligning Diffusion Models with Fine-Tuning Is Easier Than You Think](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_CRAFT_Aligning_Diffusion_Models_with_Fine-Tuning_Is_Easier_Than_You_CVPR_2026_paper.html) (CVPR 2026)
@@ -271,6 +294,9 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Imperfect Reward Models</u>
 
+- [Noise-Space Reward Alignment for Few-Step Generative Models](https://openreview.net/forum?id=Ul650mx1in) (ICLR submission 2027)
+- [PairReFL: Pairwise Reward Feedback Learning for Diffusion Models](https://openreview.net/forum?id=Xbzuq2Guj0) (ICLR submission 2027)
+- [NormGuard: Reward-Preserving Norm Constraints in Flow-Matching Reinforcement Learning](https://openreview.net/forum?id=lrpwOygf1b) (ICLR submission 2027)
 - [GARDO: Reinforcing Diffusion Models without Reward Hacking](https://openreview.net/forum?id=dmPzzDSb7m) (NeurIPS 2026) [:octocat:](https://github.com/tinnerhrhe/GARDO)
 - [Manifold Drift in Flow Preference Optimization: A Root Cause of Reward Hacking](https://openreview.net/forum?id=9dO9vJ1V5d) (NeurIPS 2026)
 - [Optimizing Visual Generative Models via Distribution-wise Rewards](https://openreview.net/forum?id=dxi8kGgKMM) (ICML 2026)
@@ -282,6 +308,11 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [Trust Your Critic: Robust Reward Modeling and Reinforcement Learning for Faithful Image Editing and Generation](https://arxiv.org/abs/2603.12247) (arXiv 2026) [:octocat:](https://github.com/VisionXLab/FIRM-Reward)
 - [Understanding Reward Hacking in Text-to-Image Reinforcement Learning](https://arxiv.org/abs/2601.03468) (arXiv 2026) [:octocat:](https://github.com/yq-hong/ArtifactReward)
 - [Generative Adversarial Post-Training Mitigates Reward Hacking in Live Human-AI Music Interaction](https://proceedings.iclr.cc/paper_files/paper/2026/hash/e6731a1d3eddafeb8c94669a1d82fc5d-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/lukewys/realchords-pytorch)
+- [Beyond the Dirac Delta: Mitigating Diversity Collapse in Reinforcement Fine-Tuning for Image Generation](https://openreview.net/forum?id=5EU8Z7LSE8) (NeurIPS 2026) [:octocat:](https://github.com/NJU-RL/DRIFT)
+- [Rethinking Visual Reasoning in Text-to-Image Reward Modeling](https://openreview.net/forum?id=NIlMvxosjw) (NeurIPS 2026)
+- [TMPO: Trajectory Matching Policy Optimization for Diverse and Efficient Diffusion Alignment](https://openreview.net/forum?id=TL8RqtISvt) (NeurIPS 2026)
+- [Auto-Rubric as Reward: From Implicit Preference to Explicit Generative Criteria](https://openreview.net/forum?id=Zf9vqc7AeL) (NeurIPS 2026)
+- [Are we really tilting? The mechanics of reward guidance in flow and diffusion models](https://openreview.net/forum?id=y7pWRezznh) (NeurIPS 2026)
 - [Data-regularized Reinforcement Learning for Diffusion Models at Scale](https://arxiv.org/abs/2512.04332) (arXiv 2025)
 - [Pref-GRPO: Pairwise Preference Reward-based GRPO for Stable Text-to-Image Reinforcement Learning](https://arxiv.org/abs/2508.20751) (arXiv 2025) [:octocat:](https://github.com/CodeGoat24/Pref-GRPO)
 - [Calibrated Multi-Preference Optimization for Aligning Diffusion Models](https://openaccess.thecvf.com/content/CVPR2025/html/Lee_Calibrated_Multi-Preference_Optimization_for_Aligning_Diffusion_Models_CVPR_2025_paper.html) (CVPR 2025)
@@ -297,6 +328,7 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [Diffusion Negative Preference Optimization Made Simple](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4ee4857a7c7b6a45b75a6a30fdc38e3a-Abstract-Conference.html) (ICLR 2026)
 - [SAIL: Self-Amplified Iterative Learning for Diffusion Model Alignment with Minimal Human Feedback](https://proceedings.iclr.cc/paper_files/paper/2026/hash/db5425cedbb9cc2b3b3b163b2326a65e-Abstract-Conference.html) (ICLR 2026)
 - [Self-NPO: Data-Free Diffusion Model Enhancement via Truncated Diffusion Fine-Tuning](https://ojs.aaai.org/index.php/AAAI/article/view/37934) (AAAI 2026) [:octocat:](https://github.com/G-U-N/Diffusion-NPO)
+- [Meta-TTRL: A Metacognitive Framework for Self-Improving Test-Time Reinforcement Learning for T2I Generation in Unified Multimodal Models](https://openreview.net/forum?id=FCG3whxlfW) (NeurIPS 2026)
 - [Ranking-based Preference Optimization for Diffusion Models from Implicit User Feedback](https://proceedings.neurips.cc/paper_files/paper/2025/hash/561dd71d04695c85e1c0f6a0fbe0bd85-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/basiclab/DiffusionDRO)
 - [Removing Concepts from Text-to-Image Models with Only Negative Samples](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e3cd4c3748274cfde024873d4ae91600-Abstract-Conference.html) (NeurIPS 2025)
 - [Diffusion-NPO: Negative Preference Optimization for Better Preference Aligned Generation of Diffusion Models](https://proceedings.iclr.cc/paper_files/paper/2025/hash/b20852ac0a083262ecc98b49bca43086-Abstract-Conference.html) (ICLR 2025) [:octocat:](https://github.com/G-U-N/Diffusion-NPO)
@@ -313,12 +345,30 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 ### <u>Theory & Analysis</u>
 
 - [Robustness of Probabilistic Models to Low-Quality Data: A Multi-Perspective Analysis](https://proceedings.iclr.cc/paper_files/paper/2026/hash/445d4481c47fd47550240a5a941cc726-Abstract-Conference.html) (ICLR 2026)
+- [An exact information theory of generalization phase transitions in Bayesian diffusion models](https://openreview.net/forum?id=SmybBxKaYv) (NeurIPS 2026)
 - [How Much is a Noisy Image Worth? Data Scaling Laws for Ambient Diffusion](https://proceedings.iclr.cc/paper_files/paper/2025/hash/45cc967d7899616f51993b7b363d35b5-Abstract-Conference.html) (ICLR 2025) [:octocat:](https://github.com/giannisdaras/ambient-laws)
 
 <a name="memorization-privacy" />
 
 ### <u>Memorization, Privacy & Copyright</u>
 
+- [Orthogonality of Generalization and Memorization Trajectories in Diffusion Models](https://openreview.net/forum?id=PGFldvKUqS) (ICLR submission 2027)
+- [Early Signatures of Memorization in Diffusion Models via Basin Geometry and Cyclic Denoising](https://openreview.net/forum?id=R0Pj5YX3Kn) (ICLR submission 2027)
+- [Invisible Theft: Memorization-Based Client-to-Client Data Leaks in Federated Diffusion Models](https://openreview.net/forum?id=UjNiMtNgR7) (ICLR submission 2027)
+- [Spectral Signatures of Memorization Basins in Diffusion Trajectories](https://openreview.net/forum?id=hK7GTDoH9p) (ICLR submission 2027)
+- [Memorization Detection in Diffusion Models via Text Embedding Interpolation](https://openreview.net/forum?id=kz4LsXfdX1) (ICLR submission 2027)
+- [Beyond Named Prompts: Mitigating Direct and Indirect IP Generation via Generation-State Intervention](https://openreview.net/forum?id=ndUcmJ8Zrx) (ICLR submission 2027)
+- [Mastering memorization in flow-based generative models via the Moreau Envelope](https://openreview.net/forum?id=nwcUf3uik4) (ICLR submission 2027)
+- [From Modes to Memories: Characterizing the Scale-Space Dynamics of Diffusion Models](https://openreview.net/forum?id=w54AHTqSLe) (ICLR submission 2027)
+- [Membership Inference for Generative Video Models](https://openreview.net/forum?id=6uYPqLZOI4) (ICLR submission 2027)
+- [How Diffusion Models Memorize](https://openreview.net/forum?id=2b5I5iwFrW) (NeurIPS 2026)
+- [Detecting Memorization in Diffusion Models via Score Evolution](https://openreview.net/forum?id=3KVTmKRBPc) (NeurIPS 2026)
+- [Cyclic Denoising Reveals Ultrastable Memories in Diffusion Models](https://openreview.net/forum?id=JaiESGVAVn) (NeurIPS 2026)
+- [Learning the Projection onto the Data Support: Distribution Learning that Avoids Memorization](https://openreview.net/forum?id=Nj1WTx7zLW) (NeurIPS 2026)
+- [On the Memorization of Consistency Distillation for Diffusion Models](https://openreview.net/forum?id=QhEYPYxSzC) (NeurIPS 2026)
+- [Rethinking Memorization–Generalization Trade-Off in Generative Models](https://openreview.net/forum?id=bYEt73s3Gs) (NeurIPS 2026)
+- [Steering Away from Memorization: Reachability-Constrained Reinforcement Learning for Text-to-Image Diffusion](https://openreview.net/forum?id=s8BKAZHA8D) (NeurIPS 2026)
+- [Privacy Amplification Persists under Unlimited Synthetic Data Release](https://openreview.net/forum?id=Ysuab2V5oE) (NeurIPS 2026)
 - [Does Generation Require Memorization? Creative Diffusion Models using Ambient Diffusion](https://proceedings.mlr.press/v267/shah25b.html) (ICML 2025) [:octocat:](https://github.com/kulinshah98/memorization_noisy_data)
 
 <a name="other" />

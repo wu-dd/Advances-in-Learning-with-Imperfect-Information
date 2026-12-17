@@ -1,7 +1,7 @@
 # LLM Post-Training with Imperfect Information
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
-<img src="https://img.shields.io/badge/Contributions-Welcome-278ea5" alt="Contrib"/> <img src="https://img.shields.io/badge/Number%20of%20Items-449-FF6F00" alt="PaperNum"/>
+<img src="https://img.shields.io/badge/Contributions-Welcome-278ea5" alt="Contrib"/> <img src="https://img.shields.io/badge/Number%20of%20Items-572-FF6F00" alt="PaperNum"/>
 
 A curated list of recent papers (2024 – now) on **post-training large language models with imperfect information**.
 
@@ -11,9 +11,10 @@ Papers are from top conferences and journals; a few recent, notable arXiv prepri
 
 This list is part of [Advances in Learning with Imperfect Information](./README.md), curated and maintained by [Dong-Dong Wu](https://wu-dd.github.io/). You can also [browse, search and filter it online](https://wu-dd.github.io/Advances-in-Learning-with-Imperfect-Information/#llm). Suggestions are welcome by email.
 
-+ :octocat: Code (243 papers have official code)
++ :octocat: Code (249 papers have official code)
 
 ## Latest Updates
++ [2026/12/17] Added 57 NeurIPS 2026 papers and 66 high-scoring ICLR 2027 submissions (average rating ≥ 3.0 on the 1–4 scale): reward hacking and Goodhart's law, harmful fine-tuning and emergent misalignment, poisoned data and subliminal learning in distillation, noisy LLM judges and verifiers, imperfect process reward models, noisy and intransitive preferences, label-free RL, learning from failed trajectories, and theory. ICLR 2027 submissions are under review and are marked *ICLR submission 2027*.
 + [2026/10/25] First release.
 
 <!-- papers:start -->
@@ -53,6 +54,7 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Noisy Preference Labels</u>
 
+- [Beyond Selection: Recycling Noisy Real-World Preference Data for Post-Training](https://openreview.net/forum?id=cBsfDpH5EP) (ICLR submission 2027)
 - [Correct, Route, Calibrate: Efficient Preference Optimization from Noisy, Heterogeneous Human Feedback](https://openreview.net/forum?id=UOoH4aqCJg) (NeurIPS 2026)
 - [Learning Where It Matters: Geometric Anchoring for Robust Preference Alignment](https://openreview.net/forum?id=Ockny0oU9m) (NeurIPS 2026)
 - [Oracle-Robust Online Alignment for Large Language Models](https://openreview.net/forum?id=gd1SmOZK7y) (NeurIPS 2026)
@@ -69,6 +71,9 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [How Well Can Preference Optimization Generalize Under Noisy Feedback?](https://openreview.net/forum?id=8f5gRWwzDx) (TMLR 2026)
 - [On Symmetric Losses for Policy Optimization with Noisy Preferences](https://openreview.net/forum?id=cBWGLmSeao) (TMLR 2026) [:octocat:](https://github.com/nissymori/SymPO)
 - [RMO: Towards Better LLM Alignment via Reshaping Reward Margin Distributions](https://ojs.aaai.org/index.php/AAAI/article/view/40565) (AAAI 2026)
+- [TPO: Tri-level Distributionally Robust Learning for OOD Direct Preference Optimization](https://openreview.net/forum?id=NkyrJPNzft) (NeurIPS 2026)
+- [Are Easier or Harder Examples Better? Rethinking Data Selection for Reward Models and Preference Optimization](https://openreview.net/forum?id=ZVpkdTlkIZ) (NeurIPS 2026)
+- [When Scores Conflict with Preferences: Pre-Alignment Diagnosis and Adaptive Correction of Constraint Drift in DPO](https://openreview.net/forum?id=bFc8A2Irjf) (NeurIPS 2026)
 - [Clean First, Align Later: Benchmarking Preference Data Cleaning for Reliable LLM Alignment](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b457a310c34efcaf6322d1bc6503ce16-Abstract-Datasets_and_Benchmarks_Track.html) (NeurIPS 2025) [:octocat:](https://github.com/deeplearning-wisc/PrefCleanBench)
 - [Less is More: Improving LLM Alignment via Preference Data Selection](https://proceedings.neurips.cc/paper_files/paper/2025/hash/ebf95a6f3c575322da15d4fd0fc2b3c8-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/xiangtanshi/DPO-Data-Selection)
 - [Scalable Valuation of Human Feedback through Provably Robust Model Alignment](https://proceedings.neurips.cc/paper_files/paper/2025/hash/c2c4c24889d8d0e4b0b0ce4a98fd56ef-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/ma921/HolderDPO)
@@ -92,12 +97,16 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Ambiguous & Inconsistent Preferences</u>
 
+- [Robust Nash Learning from Human Feedback against Preference Uncertainty](https://openreview.net/forum?id=gBfKH31uj0) (ICLR submission 2027)
+- [CO-OIPO: Coverage-Optimized Online IPO for Process Rewards under Intransitive Preferences](https://openreview.net/forum?id=NUv6o17T6r) (ICLR submission 2027)
+- [Robust Preference Alignment under Shifting Preference Distributions](https://openreview.net/forum?id=X1q8AF6kiW) (ICLR submission 2027)
 - [Distributionally Robust Listwise Preference Optimization](https://openreview.net/forum?id=FL7ACXQ5Rb) (NeurIPS 2026)
 - [Response Time Enhances Alignment with Heterogeneous Preferences](https://openreview.net/forum?id=lSacVQkH6p) (NeurIPS 2026)
 - [Act-Adaptive Margin: Dynamically Calibrating Reward Models for Subjective Ambiguity](https://aclanthology.org/2026.acl-long.710/) (ACL 2026) [:octocat:](https://github.com/calubkk/AAM)
 - [The Sign Estimator: Preference Modeling for LLM Alignment under Heterogeneity](https://openreview.net/forum?id=SyTeWTEex3) (ICML 2026)
 - [When Labelers Stay Silent: The Power of Ties in Cost-Effective Preference Learning](https://openreview.net/forum?id=dXY80mjA7D) (ICML 2026)
 - [Keep the Best, Forget the Rest: Reliable Alignment with Order-Aware Preference Optimization](https://proceedings.iclr.cc/paper_files/paper/2026/hash/bd5dd89a1a2f49ec1bdbbf5c1b5be9c4-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/pxyWaterMoon/rappo)
+- [Back to Blackwell: Closing the Loop on Intransitivity in Multi-Objective Preference Fine-Tuning](https://openreview.net/forum?id=y6JzBUPPdU) (NeurIPS 2026)
 - [On Extending Direct Preference Optimization to Accommodate Ties](https://proceedings.neurips.cc/paper_files/paper/2025/hash/4dbf3488a8da908a8177d525ede1a43a-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/EriChen0615/DPO-RKD)
 - [ResponseRank: Data-Efficient Reward Modeling through Preference Strength Learning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/17e51d497e8bacaa79582e98cd043f1a-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/timokau/response-rank)
 - [Diverging Preferences: When do Annotators Disagree and do Models Know?](https://proceedings.mlr.press/v267/zhang25bx.html) (ICML 2025)
@@ -112,10 +121,20 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Noisy AI Feedback & LLM-as-a-Judge</u>
 
+- [JudgeProfile: Understanding and Steering Subjectivity in LLM Judges](https://openreview.net/forum?id=AeTWiBS8XU) (ICLR submission 2027)
+- [AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators](https://openreview.net/forum?id=RUeuVDvSod) (ICLR submission 2027)
+- [More Convincing, Not More Correct: Self-Play Reward Hacking of Reference-Free LLM Judges](https://openreview.net/forum?id=Lpxn7lc6Dz) (ICLR submission 2027)
+- [Heads Take Sides: Imbalanced Static Voting in Unfair LLM Judges](https://openreview.net/forum?id=lbdjOpFBze) (ICLR submission 2027)
+- [When Random Number Choices Break Confidence: Restoring Reliability in LLM Judgment Guarantee](https://openreview.net/forum?id=8QDDA81MPr) (ICLR submission 2027)
 - [CoAct: Co-Active LLM Preference Learning with Human-AI Synergy](https://aclanthology.org/2026.acl-long.751/) (ACL 2026)
 - [Curriculum-RLAIF: Curriculum Alignment with Reinforcement Learning from AI Feedback](https://aclanthology.org/2026.findings-acl.1685/) (ACL 2026) [:octocat:](https://github.com/ljy2222/Curriculum-RLAIF)
 - [When Weak LLMs Speak with Confidence, Preference Alignment Gets Stronger](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d1fa901403156f5d31b1cad964d78006-Abstract-Conference.html) (ICLR 2026)
 - [AERO: Adaptive Ensemble-Disagreement Routing for Oracle Feedback in Sample-Efficient Online RLHF](https://openreview.net/forum?id=HexbOT3aCq) (NeurIPS 2026)
+- [The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge](https://openreview.net/forum?id=NmRNfA31p3) (NeurIPS 2026)
+- [AdvJudge-Zero: Binary Decision Flips in LLM-as-a-Judge via Adversarial Control Tokens](https://openreview.net/forum?id=hIXruOAir7) (NeurIPS 2026)
+- [BayesJudge: Uncertainty-Aware Bayesian Meta-Evaluation of Human and LLM Judgments](https://openreview.net/forum?id=wxiKp62nSu) (NeurIPS 2026) [:octocat:](https://github.com/Killerofthecard/BayesJudge)
+- [Auditing the Judge: Human-Derived Bias Discovery, Quantification, and Mitigation in LLM Judges](https://openreview.net/forum?id=JDZWX9hyyq) (NeurIPS 2026)
+- [Verifying Agents in Rubric-Graded Environments](https://openreview.net/forum?id=08X5C49LWf) (NeurIPS 2026)
 - [Stackelberg Self-Annotation: A Robust Approach to Data-Efficient LLM Alignment](https://proceedings.neurips.cc/paper_files/paper/2025/hash/5af741d487c5f0b08bfe56e11d1883e4-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/EunTilofy/SSAPO)
 - [Optimising Factual Consistency in Summarisation via Preference Learning from Multiple Imperfect Metrics](https://aclanthology.org/2025.findings-emnlp.940/) (EMNLP 2025) [:octocat:](https://github.com/Haruhi07/MultiMetric)
 - [Voting with the Graph: Stable RLAIF via Topological Consistency Maximization](https://arxiv.org/abs/2510.15514) (arXiv 2025)
@@ -130,6 +149,8 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Weak / Sparse Preference Supervision</u>
 
+- [Critic-Grounded Online Fine-Tuning with Active Preference Elicitation](https://openreview.net/forum?id=n5Cz9BxMXc) (ICLR submission 2027)
+- [Towards Optimality in Active Preference Learning](https://openreview.net/forum?id=tQuX3vHnVe) (ICLR submission 2027)
 - [From “Weak” Signals to Strong Models: Preference Delta Aggregation with LoRA Merging](https://openreview.net/forum?id=NTLZwZkDzg) (NeurIPS 2026) [:octocat:](https://github.com/AlbertQiSun/Preference-Delta-Aggregation)
 - [Ultra-DPO: Reimagining LLM Alignment as a Semi-Supervised Task](https://openreview.net/forum?id=11tDIVzbAR) (NeurIPS 2026)
 - [Personalizing LLMs with Binary Feedback: A Preference-Calibrated Optimization Framework](https://aclanthology.org/2026.acl-long.1222/) (ACL 2026)
@@ -152,6 +173,19 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Reward Hacking & Over-Optimization</u>
 
+- [Information-Aligned Preference Optimization for Direct Preference Learning](https://openreview.net/forum?id=0rpYxbJGn7) (ICLR submission 2027)
+- [Diagnosing and Correcting Reward Hacking in Verifiable Instruction Following](https://openreview.net/forum?id=9Ou6wrydAL) (ICLR submission 2027)
+- [Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry](https://openreview.net/forum?id=WSwBqWifkx) (ICLR submission 2027)
+- [Mitigating Reward Hacking in Realistic Scenarios through Representation Engineering](https://openreview.net/forum?id=mdfPmiv7f7) (ICLR submission 2027)
+- [Scoring Higher, Answering Worse: Mitigating Reward Hacking in Rubric-Based RL via Protocol-Level Rubrics](https://openreview.net/forum?id=hNBtS0z51X) (ICLR submission 2027)
+- [Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning](https://openreview.net/forum?id=x1NU8zqn5u) (ICLR submission 2027)
+- [Can You Trust Your Preference Models? Stackelberg Games for Alignment](https://openreview.net/forum?id=S2DezbHPhP) (ICLR submission 2027)
+- [General Preference Reinforcement Learning](https://openreview.net/forum?id=YRM6WOgIGb) (ICLR submission 2027)
+- [Revisiting Scaling Laws for Reward Optimization](https://openreview.net/forum?id=CwOUM2ZHcN) (ICLR submission 2027)
+- [The Strong, weak and benign Goodhart's law: An independence-free and paradigm-agnostic formalisation](https://openreview.net/forum?id=Nv8es4jEv9) (ICLR submission 2027)
+- [When Errors Can Be Beneficial: A Categorization of Imperfect Rewards for Policy Gradient](https://openreview.net/forum?id=vG3R1VKEtX) (ICLR submission 2027)
+- [RubricArmor: Adversarial Evolution Improves LLM-Based Rubric Generation](https://openreview.net/forum?id=q27c1fw7O9) (ICLR submission 2027)
+- [Reward Misspecification Degrades Chain-of-Thought Monitorability](https://openreview.net/forum?id=l0SF216FM3) (ICLR submission 2027)
 - [Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL](https://openreview.net/forum?id=NERzW49Ahm) (NeurIPS 2026)
 - [Mitigating Reward Hacking via Task Representations](https://openreview.net/forum?id=KYN2kU8Mva) (NeurIPS 2026)
 - [Reward Bias Substitution: Single-Axis Bias Mitigations Redirect Optimization Pressure](https://openreview.net/forum?id=Auv9cgHOSa) (NeurIPS 2026) [:octocat:](https://github.com/maxlampe/bias_substitution)
@@ -179,6 +213,12 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [Reward Hacking in Language Model Agents: Revisiting AI Safety Gridworlds](https://arxiv.org/abs/2606.15385) (COLM 2026) [:octocat:](https://github.com/asparius/verl-agent-safety)
 - [From Rebound to Remedy: Understanding and Mitigating Reward Hacking via Representation Engineering](https://arxiv.org/abs/2604.01476) (COLM 2026)
 - [From Preference Data to Personalization: Tracing Sycophancy in Large Language Models](https://openreview.net/forum?id=viJknQbGQA) (NeurIPS 2026)
+- [Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale](https://openreview.net/forum?id=365IqezUUl) (NeurIPS 2026)
+- [Gradient Routing Localizes and Removes Unintended Behaviors in RL](https://openreview.net/forum?id=Mc1ip92n6o) (NeurIPS 2026)
+- [Prompt Optimization Makes Reward Hacking Legible](https://openreview.net/forum?id=ZPxaGH2zIv) (NeurIPS 2026)
+- [IFDECORATOR: Wrapping Instruction Following Reinforcement Learning with Verifiable Rewards](https://openreview.net/forum?id=vEcdUTiDxm) (NeurIPS 2026) [:octocat:](https://github.com/guox18/IFDecorator)
+- [Receptivity and Resistance: Factual Sycophancy Across Post-Training](https://openreview.net/forum?id=IUAXqLsMTC) (NeurIPS 2026)
+- [SuperSycophantic: Stress-Testing Frontier LLMs from Single- to Multi-Turn Sycophancy](https://openreview.net/forum?id=v2ZJiUHkC6) (NeurIPS 2026)
 - [Mitigating Reward Over-optimization in Direct Alignment Algorithms with Importance Sampling](https://proceedings.neurips.cc/paper_files/paper/2025/hash/8f6c674a7edf57912f1a5830f4a66e3f-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/duyhominhnguyen/IS-DAAs)
 - [Rectifying Shortcut Behaviors in Preference-based Reward Learning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/5d97b7e62022c859347397f6c1e8d0f9-Abstract-Conference.html) (NeurIPS 2025)
 - [Natural Emergent Misalignment from Reward Hacking in Production RL](https://arxiv.org/abs/2511.18397) (arXiv 2025)
@@ -214,6 +254,8 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Noisy Verifiers & Rewards in RLVR</u>
 
+- [Can LLMs Learn to Reason Robustly under Noisy Labels?](https://openreview.net/forum?id=01xQfhQPAk) (ICLR submission 2027) [:octocat:](https://github.com/ShenzhiYang2000/OLR)
+- [Better Policies, Worse Verifier Audits](https://openreview.net/forum?id=wScns4xdaT) (ICLR submission 2027)
 - [Noisy Data is Destructive to Reinforcement Learning with Verifiable Rewards](https://openreview.net/forum?id=UY4F6bcSSP) (NeurIPS 2026)
 - [From Accuracy to Robustness: A Study of Rule- and Model-based Verifiers in Mathematical Reasoning](https://arxiv.org/abs/2505.22203) (EMNLP 2026) [:octocat:](https://github.com/hkust-nlp/RL-Verifier-Robustness)
 - [Robust Code RL via Faulty-Code-Driven Test case Synthesis and Dense Reward Shaping](https://arxiv.org/abs/2608.24135) (EMNLP 2026)
@@ -222,12 +264,15 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [Rate or Fate? RLVεR: Reinforcement Learning with Verifiable Noisy Rewards](https://openreview.net/forum?id=LwB2EacVT6) (ICML 2026) [:octocat:](https://github.com/cognichip/Noisy-RL)
 - [Spurious Rewards Paradox: Mechanistically Understanding How RLVR Activates Memorization Shortcuts in LLMs](https://openreview.net/forum?id=SGUSUm2491) (ICML 2026) [:octocat:](https://github.com/idwts/How-RLVR-Activates-Memorization-Shortcuts)
 - [Spurious Rewards: Rethinking Training Signals in RLVR](https://openreview.net/forum?id=tqTNOpkP5j) (ICML 2026) [:octocat:](https://github.com/ruixin31/Spurious_Rewards)
-- [Can LLMs Learn to Reason Robustly under Noisy Supervision?](https://arxiv.org/abs/2604.03993) (arXiv 2026) [:octocat:](https://github.com/ShenzhiYang2000/OLR)
 - [Exploration vs Exploitation: Rethinking RLVR through Clipping, Entropy, and Spurious Reward](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d99e8e80a6c41e148db686918dd7eab3-Abstract-Conference.html) (ICLR 2026)
 - [FAPO: Flawed-Aware Policy Optimization for Efficient and Reliable Reasoning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/fe5c31e525e9a26a1426ab0b589f42fe-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/yyDing1/FAPO)
 - [HARDTESTGEN: A High-Quality RL Verifier Generation Pipeline for LLM Algorithimic Coding](https://proceedings.iclr.cc/paper_files/paper/2026/hash/3c11cea35aa2e4797b2f239da378927b-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/LeiLiLab/HardTestGen)
 - [LLMs Gaming Verifiers: RLVR can Lead to Reward Hacking](https://arxiv.org/abs/2604.15149) (arXiv 2026)
 - [When Can LLMs Learn to Reason with Weak Supervision?](https://arxiv.org/abs/2604.18574) (arXiv 2026)
+- [LLM-as-a-Tutor: Policy-Aware Prompt Adaptation for Non-Verifiable RL](https://openreview.net/forum?id=hKGWL5CWJn) (NeurIPS 2026)
+- [Tail Competition Explains Scaling in Best-of-N Sampling with Imperfect Judges](https://openreview.net/forum?id=g0h3FQFGch) (NeurIPS 2026)
+- [Can LLMs Reliably Grade Olympiad Proofs? A Controlled Study of Mathematical Verification with LLMs](https://openreview.net/forum?id=Ln6SxXlGAj) (NeurIPS 2026) [:octocat:](https://github.com/aziksh-ospanov/TROJAN)
+- [Selected-Tail Reliability in Verifier-Guided Best-of-N Inference](https://openreview.net/forum?id=2A1ozLhi9p) (NeurIPS 2026)
 - [NaDRO: Leveraging Dual-Reward Strategies for LLMs Training on Noisy Data](https://proceedings.neurips.cc/paper_files/paper/2025/hash/d384ee6e65b5a10150b599a6d251663a-Abstract-Conference.html) (NeurIPS 2025)
 - [Reinforcement Learning with Verifiable yet Noisy Rewards under Imperfect Verifiers](https://arxiv.org/abs/2510.00915) (arXiv 2025) [:octocat:](https://github.com/caixq1996/noisy-RLVR)
 - [Cooper: Co-Optimizing Policy and Reward Models in Reinforcement Learning for Large Language Models](https://arxiv.org/abs/2508.05613) (arXiv 2025) [:octocat:](https://github.com/zju-real/cooper)
@@ -240,6 +285,8 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Imperfect Process Reward Models</u>
 
+- [Learning When to Edit: Improving Process Verification through Calibration](https://openreview.net/forum?id=2rDXHBYR9W) (ICLR submission 2027)
+- [Do Process Reward Models Fail to Detect Errors, or Fail to Decide? A Controlled Study of Operating Points](https://openreview.net/forum?id=NzRJ3C97oF) (ICLR submission 2027)
 - [Adversarial Training for Process Reward Models](https://openreview.net/forum?id=43Hwj59jZg) (ICML 2026)
 - [DC-W2S: Dual-Consensus Weak-to-Strong Training for Reliable Process Reward Modeling in Biological Reasoning](https://openreview.net/forum?id=Lh3Hico2Pe) (ICML 2026)
 - [Reward Under Attack: Analyzing the Robustness and Hackability of Process Reward Models](https://openreview.net/forum?id=phHnze3Nfm) (ICML 2026) [:octocat:](https://github.com/SqueezeAILab/reward-under-attack)
@@ -254,6 +301,7 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 ### <u>Reward Uncertainty & Misspecification</u>
 
 - [Mitigating Reward Hacking in RLHF via Bayesian Non-negative Reward Modeling](https://openreview.net/forum?id=DfhMMHXDuu) (ICML 2026) [:octocat:](https://github.com/GuoweiRong/Bayesian-Non-negative-Reward-Model)
+- [S2T-RLHF: Hierarchical Credit Assignment for Stable Preference-Based RLHF](https://openreview.net/forum?id=s0T8MQbeRk) (NeurIPS 2026)
 - [Ask a Strong LLM Judge when Your Reward Model is Uncertain](https://proceedings.neurips.cc/paper_files/paper/2025/hash/6c312cf14321a99ae3788a41593cf2bd-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/horizon-llm/uncertainty-router)
 - [Can RLHF be More Efficient with Imperfect Reward Models? A Policy Coverage Perspective](https://proceedings.mlr.press/v267/huang25o.html) (ICML 2025) [:octocat:](https://github.com/jiaweihhuang/RLHF_RewardTransfer)
 - [Policy Filtration for RLHF to Mitigate Noise in Reward Models](https://proceedings.mlr.press/v267/zhang25bq.html) (ICML 2025) [:octocat:](https://github.com/swtheing/PF-PPO-RLHF)
@@ -273,6 +321,9 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Weak-to-Strong Generalization</u>
 
+- [Weak-to-Strong On-Policy Distillation](https://openreview.net/forum?id=CS0Sx3gpKP) (ICLR submission 2027)
+- [Eliciting Weak-to-Strong Generalization with On-Policy Reverse Distillation](https://openreview.net/forum?id=rcTBR9J06T) (ICLR submission 2027)
+- [Learning Where and How to Train from Model History: Supervised Fine-Tuning with Historical States](https://openreview.net/forum?id=ZyXX3b9AYN) (ICLR submission 2027)
 - [The Mechanism of Weak-to-Strong Generalization: Feature Elicitation from Latent Knowledge](https://openreview.net/forum?id=2Ibq2ITNEb) (NeurIPS 2026)
 - [Contrastive Weak-to-Strong Generalization](https://openreview.net/forum?id=maOM1OWNZ6) (ICML 2026) [:octocat:](https://github.com/jianghoucheng/ConG)
 - [EnsemW2S: Enhancing Weak-to-Strong Generalization with Large Language Model Ensembles](https://aclanthology.org/2026.findings-acl.2093/) (ACL Findings 2026)
@@ -285,6 +336,8 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [Weak-to-Strong Generalization with Failure Trajectories](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f3a935fc7a991a4c2be0606fb7f50098-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/yeruimeng/TraTree)
 - [Incentivizing Strong Reasoning from Weak Supervision](https://aclanthology.org/2026.eacl-long.336/) (EACL 2026) [:octocat:](https://github.com/W2SR-ARR/Code)
 - [Selective Weak-to-Strong Generalization](https://ojs.aaai.org/index.php/AAAI/article/view/41089) (AAAI 2026)
+- [Measuring Weak-to-Strong Legibility of Reasoning Models](https://openreview.net/forum?id=IR4nD1PK12) (NeurIPS 2026)
+- [Calibration without Ground Truth](https://openreview.net/forum?id=STxXui2w7z) (NeurIPS 2026)
 - [Weak-to-Strong Generalization under Distribution Shifts](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e19583fd7768217b49db8f77c9f3e952-Abstract-Conference.html) (NeurIPS 2025)
 - [Limitations of Refinement Methods for Weak to Strong Generalization](https://openreview.net/forum?id=OKvSnV5Ar7) (COLM 2025)
 - [Discrepancies are Virtue: Weak-to-Strong Generalization through Lens of Intrinsic Dimension](https://proceedings.mlr.press/v267/dong25g.html) (ICML 2025)
@@ -347,6 +400,9 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [Search Self-Play: Pushing the Frontier of Agent Capability without Supervision](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6ac12f42db406e6be14d669884e73212-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/Qwen-Applications/SSP)
 - [From RLVR to RLSVR: Task Transformation Induces Self-Verifiable Rewards for Open-Ended LLM Self-Improvement](https://openreview.net/forum?id=ztvCPuZ0oB) (COLM 2026) [:octocat:](https://github.com/wangqinsi1/RLSVR)
 - [Conversation for Non-verifiable Learning: Self-Evolving Large Language Models through Meta-Evaluation](https://openreview.net/forum?id=Wba6w3pzbj) (ICML 2026)
+- [AdaPO: Towards Principled Efficient Rollout Allocation in Test-Time Training](https://openreview.net/forum?id=VhEkh5UxQR) (NeurIPS 2026) [:octocat:](https://github.com/GeometricMLMechanism/AdaPO)
+- [Coherence Mechanisms for Provable Self-Improvement](https://openreview.net/forum?id=fp0D7ypA3g) (NeurIPS 2026)
+- [VI-CuRL: Stabilizing Verifier-Independent RL Reasoning via Confidence-Guided Variance Reduction](https://openreview.net/forum?id=9JXekpggtg) (NeurIPS 2026)
 - [Absolute Zero: Reinforced Self-play Reasoning with Zero Data](https://proceedings.neurips.cc/paper_files/paper/2025/hash/9837dc00ff67d176373268ed48042d49-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/LeapLabTHU/Absolute-Zero-Reasoner)
 - [Beyond Verifiable Rewards: Scaling Reinforcement Learning in Language Models to Unverifiable Data](https://proceedings.neurips.cc/paper_files/paper/2025/hash/6bd67a424dc59481e1e5a5061ffc8dfe-Abstract-Conference.html) (NeurIPS 2025)
 - [Consistent Paths Lead to Truth: Self-Rewarding Reinforcement Learning for LLM Reasoning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/565f995643da6329cec701f26f8579f5-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/sastpg/CoVo)
@@ -366,12 +422,16 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Partial, Negative & Incomplete Supervision</u>
 
+- [Inducing Process Supervision from Outcome-Only Reinforcement Learning](https://openreview.net/forum?id=YMcnBtdhGJ) (ICLR submission 2027)
+- [Learning Process Rewards via Reasoning State Propagation](https://openreview.net/forum?id=AFFYDV3onB) (ICLR submission 2027)
+- [When Self-Belief Misleads: Active Label Acquisition for Reinforcement Learning with Verifiable Rewards](https://openreview.net/forum?id=gTmAU56bNb) (ICLR submission 2027)
 - [MemReward: Graph-Based Experience Memory for LLM Reward Prediction with Limited Labels](https://openreview.net/forum?id=A5lXDI842J) (NeurIPS 2026)
 - [Negative-Only Policy Optimization for One-Sided Verifiable Rewards](https://openreview.net/forum?id=RpadYP6yxY) (NeurIPS 2026)
 - [Positive–Unlabeled Reinforcement Learning Distillation for On-Premise Small Models](https://openreview.net/forum?id=WyQlim30lN) (ICML 2026)
 - [What If Consensus Lies? Selective-Complementary Reinforcement Learning at Test Time](https://aclanthology.org/2026.acl-long.1337/) (ACL 2026) [:octocat:](https://github.com/Jasper-Yan/SCRL)
 - [Annotation-Efficient Honesty Alignment via Confidence Elicitation and Calibration](https://proceedings.iclr.cc/paper_files/paper/2026/hash/7e9ce8dc03e403c1198ac896fcfdcee0-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/Trustworthy-Information-Access/Annotation-Efficient-Universal-Honesty-Alignment)
 - [TraPO: A Semi-Supervised Reinforcement Learning Framework for Boosting LLM Reasoning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/bb290ccaacc433da7ec192e6c4d909b3-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/ShenzhiYang2000/TRAPO)
+- [SPRM: From Cooperative Games to Marginal-Contribution Process Reward Modeling](https://openreview.net/forum?id=o6rESNXJwW) (NeurIPS 2026) [:octocat:](https://github.com/by0214/sprm-open)
 - [The Surprising Effectiveness of Negative Reinforcement in LLM Reasoning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b8026fe01f5f8f7a80a1a9bf01d08cad-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/TianHongZXY/RLVR-Decomposed)
 - [Free Process Rewards without Process Labels](https://proceedings.mlr.press/v267/yuan25c.html) (ICML 2025) [:octocat:](https://github.com/PRIME-RL/ImplicitPRM)
 - [Semi-supervised Fine-tuning for Large Language Models](https://aclanthology.org/2025.findings-naacl.151/) (NAACL Findings 2025) [:octocat:](https://github.com/luo-junyu/SemiEvol)
@@ -384,6 +444,7 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 - [Scaling Reward Modeling without Human Supervision](https://openreview.net/forum?id=yD1cdr9cGj) (NeurIPS 2026)
 - [ConsistRM: Improving Generative Reward Models via Consistency-Aware Self-Training](https://aclanthology.org/2026.acl-long.1830/) (ACL 2026)
+- [ABC-Align: Prediction-Powered Alignment with Adaptive Bias Control](https://openreview.net/forum?id=ymfnBICWLI) (NeurIPS 2026)
 - [Self-Training Large Language Models with Confident Reasoning](https://aclanthology.org/2025.findings-emnlp.806/) (EMNLP Findings 2025) [:octocat:](https://github.com/hsjang0/CORE-PO)
 - [Self-Consistency Preference Optimization](https://proceedings.mlr.press/v267/prasad25a.html) (ICML 2025)
 - [Learning with Less: Knowledge Distillation from Large Language Models via Unlabeled Data](https://aclanthology.org/2025.findings-naacl.142/) (NAACL Findings 2025)
@@ -414,6 +475,7 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Flawed Demonstrations & Reasoning Traces</u>
 
+- [Correct Answers, Invalid Traces: What Verifiable Grade-School Math Reveals About Chain-of-Thought Traces](https://openreview.net/forum?id=Cx5GsIJgpZ) (ICLR submission 2027)
 - [Harnessing Negative Signals: Reinforcement Distillation from Teacher Data for LLM Reasoning](https://aclanthology.org/2026.acl-long.74/) (ACL 2026) [:octocat:](https://github.com/Tim-Siu/reinforcement-distillation)
 - [Learning from Mistakes: Negative Reasoning Samples Enhance Out-of-Domain Generalization](https://aclanthology.org/2026.acl-long.1370/) (ACL 2026)
 - [RIFT: Repurposing Negative Samples via Reward-Informed Fine-Tuning](https://aclanthology.org/2026.findings-acl.706/) (ACL Findings 2026)
@@ -432,10 +494,22 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Imperfect Teachers in Distillation</u>
 
+- [On the off-policy teacher in On-Policy Distillation](https://openreview.net/forum?id=BBazok7QP3) (ICLR submission 2027)
+- [Does On-Policy Distillation Really Distill? From Noisy Teacher to Self-Improvement](https://openreview.net/forum?id=kEggqPr5Wc) (ICLR submission 2027)
+- [Do As I Do, Not As I Say - On-Policy Distillation Inherits the Teacher in Vision-Language Models](https://openreview.net/forum?id=yjW1FRFDrN) (ICLR submission 2027)
+- [Whom Should a Student Trust? Unsupervised Reliability Estimation for Multi-Teacher Distillation](https://openreview.net/forum?id=mlIb0gn3DJ) (ICLR submission 2027)
+- [Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers](https://openreview.net/forum?id=NVwYWdQv9b) (ICLR submission 2027)
+- [On-Policy Self-Distillation with Sampled Demonstrations Reduces Output Diversity](https://openreview.net/forum?id=YrFQfNdCBC) (ICLR submission 2027)
+- [Defence against the dark arts of distillation: Unsupervised discovery of subliminal learning](https://openreview.net/forum?id=ONzfXsihD3) (ICLR submission 2027)
 - [Behavior Cloning is Not All You Need: The Optimality of On-Policy Distillation for Noisy Expert Feedback](https://openreview.net/forum?id=gLfGap1Y0U) (NeurIPS 2026)
 - [Distilling What Matters: Confidence-Aware Selective Distillation for Large Language Models](https://openreview.net/forum?id=mhRs8gO4jl) (NeurIPS 2026)
 - [When Are Teacher Tokens Reliable? Position-Weighted On-Policy Self-Distillation for Reasoning](https://openreview.net/forum?id=wPMiko3NFZ) (NeurIPS 2026) [:octocat:](https://github.com/SaFo-Lab/PW-OPSD)
 - [Exploring Knowledge Purification in Multi-Teacher Knowledge Distillation for LLMs](https://proceedings.iclr.cc/paper_files/paper/2026/hash/bee5a0651c7052e61771b9ff7b9f93d2-Abstract-Conference.html) (ICLR 2026)
+- [Subliminal Learning as Trait-Direction Drift: A Mechanism and Targeted Control under SFT Distillation](https://openreview.net/forum?id=B3eilxnBkK) (NeurIPS 2026)
+- [Your Teacher Can’t Help You Here: Combating Supervision Fidelity Decay in On-Policy Distillation](https://openreview.net/forum?id=FKhBVYNfpr) (NeurIPS 2026)
+- [Subliminal Transfer of Unsafe Behaviors in AI Agent Distillation](https://openreview.net/forum?id=Jk4Gr2aX9Y) (NeurIPS 2026)
+- [The Many Faces of On-Policy Distillation: Pitfalls, Mechanisms, and Fixes](https://openreview.net/forum?id=OCD8O5lBRt) (NeurIPS 2026)
+- [Subliminal Learning Is Steering Vector Distillation](https://openreview.net/forum?id=HTU3jyiPs0) (NeurIPS 2026)
 - [Learning from Committee: Reasoning Distillation from a Mixture of Teachers with Peer-Review](https://aclanthology.org/2025.findings-acl.217/) (ACL Findings 2025) [:octocat:](https://github.com/zhuochunli/Learn-from-Committee)
 - [On Teacher Hacking in Language Model Distillation](https://proceedings.mlr.press/v267/tiapkin25a.html) (ICML 2025)
 - [Learning from Imperfect Data: Towards Efficient Knowledge Distillation of Autoregressive Language Models for Text-to-SQL](https://aclanthology.org/2024.findings-emnlp.403/) (EMNLP Findings 2024)
@@ -446,6 +520,7 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Synthetic Data, Self-Improvement & Model Collapse</u>
 
+- [Rewriting Scaling Laws for Synthetic Data with Compute and Data Constraints](https://openreview.net/forum?id=6Pk3ygy5Aw) (ICLR submission 2027)
 - [From Collapse to Improvement: Statistical Perspectives on the Evolutionary Dynamics of Iterative Training on Contaminated Sources](https://openreview.net/forum?id=yfGxUZj1zT) (NeurIPS 2026)
 - [No Model Required: Text Entropy Rate Filtering Prevents Iterative Fine-Tuning Collapse](https://openreview.net/forum?id=1rTomFsjg0) (NeurIPS 2026) [:octocat:](https://github.com/lewismath/no-model-required)
 - [Self-Trained Verification for Training- and Test-Time Self-Improvement](https://openreview.net/forum?id=KdMT1obOmV) (NeurIPS 2026) [:octocat:](https://github.com/ar-forum/stv)
@@ -473,8 +548,14 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Imperfect Agent Trajectories</u>
 
+- [The Wisdom of Wrong Crowds: Learning from Disagreement Among Failed Rollouts](https://openreview.net/forum?id=eDtO9di9ih) (ICLR submission 2027)
+- [Vh-gpo: Verified Handoff for LLM AGENT Reinforcement Learning](https://openreview.net/forum?id=x8xC02yO8n) (ICLR submission 2027)
+- [TrajFix: Correcting Failed Trajectories to Scale Verifiable Software-Engineering Data](https://openreview.net/forum?id=sU2zvAm0va) (ICLR submission 2027)
+- [Shockingly Simple Self-retrospection Improves Agentic Models Without RL](https://openreview.net/forum?id=fcQaMnBdzB) (ICLR submission 2027)
 - [Failures are Treasures: Constructing a Pedagogical Bridge for Agentic Strategy Distillation](https://aclanthology.org/2026.findings-acl.938/) (ACL Findings 2026)
 - [Student-Centered Distillation Narrows the Agentic Gap Between Small and Large LLMs](https://openreview.net/forum?id=KaTYG9LGJv) (ICML 2026) [:octocat:](https://github.com/haruhi-sudo/SCoRe)
+- [Bilevel Optimization of Synthetic Trajectories for Multi-Turn LLM Fine-Tuning](https://openreview.net/forum?id=7kLOx2KkF4) (NeurIPS 2026)
+- [AgentBrew: Offline Tool-Use Agent Learning from Raw Real-World Trajectories](https://openreview.net/forum?id=yPSKli19Mm) (NeurIPS 2026)
 - [STeCa: Step-level Trajectory Calibration for LLM Agent Learning](https://aclanthology.org/2025.findings-acl.604/) (ACL Findings 2025) [:octocat:](https://github.com/WangHanLinHenry/STeCa)
 - [Teaching Text Agents to Learn Sequential Decision Making from Failure](https://aclanthology.org/2025.acl-long.1526/) (ACL 2025) [:octocat:](https://github.com/riken-grp/text-agent)
 - [Exploring Expert Failures Improves LLM Agent Tuning](https://arxiv.org/abs/2504.13145) (arXiv 2025) [:octocat:](https://github.com/lan-lc/EEF)
@@ -493,6 +574,11 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Poisoned Preference & Reward Data</u>
 
+- [Homeopathic Learning: Diluting poisoned data can strengthen the behaviour it transmits](https://openreview.net/forum?id=DhZoJjdjzK) (ICLR submission 2027)
+- [Pick Your Poison: Learning to Select Poison Sets for Stronger LLM Backdoor Attacks](https://openreview.net/forum?id=Dmh1NL7Nes) (ICLR submission 2027)
+- [Echo Poisoning: Feedback-Amplified Attacks in On-Policy Distillation](https://openreview.net/forum?id=DzqjXJUOtD) (ICLR submission 2027)
+- [Regularization Amplifies Subliminal Learning](https://openreview.net/forum?id=RQVfKLuzYb) (ICLR submission 2027)
+- [FTTrap: Downstream Fine-Tuning Walks into a Backdoor Trap](https://openreview.net/forum?id=yg0Wa2OH5s) (ICLR submission 2027)
 - [BiasTrojan: LLM Judgers Are Easily Distorted by Few Hundreds of Contrastive Biased Training Data](https://openreview.net/forum?id=k8KvasBchQ) (NeurIPS 2026)
 - [Few-Shot Truly Benign DPO Attack for Jailbreaking LLMs](https://openreview.net/forum?id=e0AAyKxXc8) (NeurIPS 2026)
 - [GREAT: Generalizable Backdoor Attacks in RLHF via Emotion-Aware Trigger Synthesis](https://aclanthology.org/2026.findings-emnlp.1737/) (EMNLP Findings 2026) [:octocat:](https://github.com/PiyushWithPant/GREAT)
@@ -505,6 +591,10 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [Poison with Style: A Practical Poisoning Attack on Code Large Language Models](https://openreview.net/forum?id=Nyn7GCUhLA) (ICML 2026) [:octocat:](https://github.com/khangtran2020/pws)
 - [Weird Generalization from Narrow Finetuning: Persona Shifts and Inductive Backdoors](https://openreview.net/forum?id=GaxSVzlXpM) (NeurIPS 2026) [:octocat:](https://github.com/JCocola/weird-generalization-and-inductive-backdoors)
 - [Phantom Transfer: Data Poisoning can Survive Data-Level Defences](https://openreview.net/forum?id=uqYXmNMqRZ) (NeurIPS 2026) [:octocat:](https://github.com/tolgadur/phantom-transfer)
+- [Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples](https://openreview.net/forum?id=BxdDYMEfcZ) (NeurIPS 2026)
+- [CSO-LLM: Class Subspace Orthogonalization for Post-Training Backdoor Detection and Trigger Inversion in LLMs](https://openreview.net/forum?id=IkSweNEars) (NeurIPS 2026)
+- [FloatDoor: Platform triggered Backdoors in LLMs](https://openreview.net/forum?id=JXCNATN5cG) (NeurIPS 2026)
+- [Benign Reinforcement Learning Can Amplify Latent Backdoors](https://openreview.net/forum?id=oGkR8QUVmY) (NeurIPS 2026)
 - [Virus Infection Attack on LLMs: Your Poisoning Can Spread "VIA" Synthetic Data](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e6c5195dac675f03d0fcf3955bcdd3c9-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/liangzid/VirusInfectionAttack)
 - [PoisonBench: Assessing Language Model Vulnerability to Poisoned Preference Data](https://proceedings.mlr.press/v267/fu25e.html) (ICML 2025) [:octocat:](https://github.com/TingchenFu/PoisonBench)
 - [Policy Teaching via Data Poisoning in Learning from Human Preferences](https://proceedings.mlr.press/v258/nika25a.html) (AISTATS 2025)
@@ -523,6 +613,16 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Harmful Fine-Tuning Attacks & Defenses</u>
 
+- [Technique Awareness as an Alignment Risk: Model Familiarity with Inoculation Prompting Amplifies Natural Emergent Misalignment](https://openreview.net/forum?id=4Mg0HWnNSL) (ICLR submission 2027)
+- [One Patch Fits All: Optimizing Universal Safety Patches for Fine-tuned LLMs](https://openreview.net/forum?id=6ZdRmR5sxG) (ICLR submission 2027)
+- [ASCENT: First-Order Optimal Fine-Tuning with Recalibration for Safety--Utility Co-Enhancement](https://openreview.net/forum?id=6mOJW1VvOu) (ICLR submission 2027)
+- [When Safety Fails Collectively: Robust Alignment Against Harmful Fine-Tuning via Joint Weight Perturbations](https://openreview.net/forum?id=CRHLdRAVgK) (ICLR submission 2027)
+- [AlignLock: Align and Freeze Safety-Critical Layers for Robust LLM Fine-Tuning](https://openreview.net/forum?id=FsMaAZOsLq) (ICLR submission 2027)
+- [DETER: Suppression During Pretraining for Tamper Resistance](https://openreview.net/forum?id=knv4wu3JP5) (ICLR submission 2027)
+- [Intent Heads Build the Path to Emergent Misalignment Before Fine-Tuning](https://openreview.net/forum?id=wcwqo27HIQ) (ICLR submission 2027)
+- [Safety Risk of Fine-Tuning Data Is Not a Property of the Sample Alone](https://openreview.net/forum?id=Jo6U0y2omr) (ICLR submission 2027)
+- [Mass Producing Training Data with Surprising Side Effects](https://openreview.net/forum?id=2tazO2bYY3) (ICLR submission 2027)
+- [Alignment Forecasting: Predicting Misalignment From Training Data](https://openreview.net/forum?id=ME9fL9xjfe) (ICLR submission 2027)
 - [Self-Recognition Finetuning can Reverse and Prevent Emergent Misalignment](https://openreview.net/forum?id=59CXcl41Fa) (NeurIPS 2026) [:octocat:](https://github.com/atagade/sgtr-em)
 - [No, of Course I Can! Deeper Fine-Tuning Attacks That Bypass Token-Level Safety Mechanisms](https://proceedings.iclr.cc/paper_files/paper/2026/hash/71f21ac7a1985e1d7d9a4ecd0a03e993-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/jlkazdan/NOICE)
 - [Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment](https://openreview.net/forum?id=3Rc9uH2uQ1) (NeurIPS 2026) [:octocat:](https://github.com/git-disl/Tcell)
@@ -546,6 +646,18 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [Trojan-Speak: Bypassing Constitutional Classifiers with No Jailbreak Tax via Adversarial Finetuning](https://openreview.net/forum?id=5Aydbj0wYI) (ICML 2026)
 - [Toward Safe Quantization-Aware Fine-tuning: Understanding and Mitigating Safety Alignment Degradation](https://openreview.net/forum?id=vF2Xhg2s31) (ICML 2026)
 - [The Heterogeneous Safety Impacts of Benign Multilingual Fine-Tuning](https://openreview.net/forum?id=5M6NoV6Hs6) (ICML 2026) [:octocat:](https://github.com/kairawal/mlsft)
+- [Model Immunization Beyond Condition Numbers: The Importance of Plateau Regions](https://openreview.net/forum?id=2rJ1EO5eki) (NeurIPS 2026) [:octocat:](https://github.com/minhquoc0712/BECON)
+- [Fine-tuning Does Not Reach All: Uneven Safety and Knowledge Dynamics in Language Models](https://openreview.net/forum?id=7MsNSkqKWp) (NeurIPS 2026)
+- [Persona-Model Collapse in Emergent Misalignment](https://openreview.net/forum?id=K5bBnxdnZ5) (NeurIPS 2026)
+- [The Piggyback Hypothesis of Generalization: Explaining and Mitigating Emergent Misalignment](https://openreview.net/forum?id=QcDWdHgd06) (NeurIPS 2026)
+- [Conditional misalignment: common interventions can hide emergent misalignment behind contextual triggers](https://openreview.net/forum?id=bZlqpkQW7o) (NeurIPS 2026)
+- [Examining the Impact of Data and Training Methods on Emergent and Subliminal Misalignment](https://openreview.net/forum?id=kez5eKP7QS) (NeurIPS 2026)
+- [Alignment Dynamics in LLM Fine-Tuning](https://openreview.net/forum?id=iRH7xi46GH) (NeurIPS 2026)
+- [(Mis)generalization of Helpful-Only Fine-Tuning](https://openreview.net/forum?id=F37WYmfO6k) (NeurIPS 2026)
+- [GradShield: Alignment Preserving Finetuning](https://openreview.net/forum?id=dQFVIxjyvV) (NeurIPS 2026)
+- [Innocuous-Seeming Data, Latent Ideology: Ideological Generalisation in Finetuned LLMs](https://openreview.net/forum?id=wYDEd2wtpL) (NeurIPS 2026)
+- [OASIS: Online Adaptive Steering for In-Training Safety of LLMs](https://openreview.net/forum?id=5idvmMr6r1) (NeurIPS 2026)
+- [When Safety Becomes An Outlier: Understanding the Retention of LLM Safety Behaviors](https://openreview.net/forum?id=b28qPD14np) (NeurIPS 2026)
 - [Antidote: Post-fine-tuning Safety Alignment for Large Language Models against Harmful Fine-tuning Attack](https://proceedings.mlr.press/v267/huang25b.html) (ICML 2025) [:octocat:](https://github.com/git-disl/Antidote)
 - [Booster: Tackling Harmful Fine-tuning for Large Language Models via Attenuating Harmful Perturbation](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a7ac8a21e5a27e7ab31a5f42a0117bdb-Abstract-Conference.html) (ICLR 2025) [:octocat:](https://github.com/git-disl/Booster)
 - [Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs](https://proceedings.mlr.press/v267/betley25a.html) (ICML 2025) [:octocat:](https://github.com/emergent-misalignment/emergent-misalignment)
@@ -583,12 +695,15 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Corruption-Robust Post-Training</u>
 
+- [From Dueling Bandits to Episodic MDPs: Learning with Adversarial Preference Feedback](https://openreview.net/forum?id=DTySOElXfw) (ICLR submission 2027)
 - [GradSentry: Gradient Spectral Entropy for Backdoor Sample Filtering in Large Language Model Fine-Tuning](https://aclanthology.org/2026.emnlp-main.210/) (EMNLP 2026)
 - [Robust Direct Preference Optimization under Preference Label-Flip Attacks](https://arxiv.org/abs/2610.24945) (arXiv 2026)
 - [Improved Bounds for Private and Robust Alignment](https://openreview.net/forum?id=r3PKGNlKET) (ICML 2026)
 - [Merging Triggers, Breaking Backdoors: Defensive Poisoning for Instruction-Tuned Language Models](https://aclanthology.org/2026.acl-long.1113/) (ACL 2026) [:octocat:](https://github.com/mountinyy/MB-Defense)
 - [Corruption-robust Offline Multi-agent Reinforcement Learning from Human Feedback](https://proceedings.mlr.press/v300/nika26a.html) (AISTATS 2026)
 - [Towards Poisoning Robustness Certification for Natural Language Generation](https://arxiv.org/abs/2602.09757) (arXiv 2026)
+- [Backdoor Purification for LoRA-Tuned LLMs via Null-Space Projection](https://openreview.net/forum?id=NAtwr6xj7t) (NeurIPS 2026)
+- [Backdoor Containment via Expert Quarantine and Shutdown in LLMs](https://openreview.net/forum?id=q7PGR1UITf) (NeurIPS 2026)
 - [Strategyproof Reinforcement Learning from Human Feedback](https://proceedings.neurips.cc/paper_files/paper/2025/hash/92f43b1d33fae4aa1958f75317f0cec1-Abstract-Conference.html) (NeurIPS 2025)
 - [Provably Mitigating Corruption, Overoptimization, and Verbosity Simultaneously in Offline and Online RLHF/DPO Alignment](https://arxiv.org/abs/2510.05526) (arXiv 2025)
 - [A Unified Theoretical Analysis of Private and Robust Offline Alignment: from RLHF to DPO](https://proceedings.mlr.press/v267/zhou25ac.html) (ICML 2025)
@@ -602,6 +717,10 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Theory</u>
 
+- [Non-vacuous Generalization Bounds for Reinforcement Learning with Verifiable Rewards](https://openreview.net/forum?id=U3tUQMooJO) (ICLR submission 2027)
+- [Learning without Overwriting: A Theory of Self-Distillation and Supervised Fine-Tuning in Continual Reasoning](https://openreview.net/forum?id=zQnQL2xLJ9) (ICLR submission 2027)
+- [Is Preventing Model Distillation Possible? A Theoretical Perspective](https://openreview.net/forum?id=ClRV6QBTCx) (ICLR submission 2027)
+- [RLHF without Reward Clipping: Near-Optimal Distortion at Every KL Budget](https://openreview.net/forum?id=PlspL3L46i) (ICLR submission 2027)
 - [Explaining and Preventing Alignment Collapse in Iterative RLHF](https://openreview.net/forum?id=3azE5mTgC1) (NeurIPS 2026) [:octocat:](https://github.com/GauthierE/fpo)
 - [Finding the Signal in the Spam: Jointly Learning Rewards and Worker Reliability from Pairwise Comparisons](https://proceedings.mlr.press/v337/shejole26a.html) (UAI 2026) [:octocat:](https://github.com/KaustubhShejole/BoRa_EM)
 - [Statistical Impossibility and Possibility of Aligning LLMs with Human Preferences: From Condorcet Paradox to Nash Equilibrium](https://icml.cc/virtual/2026/poster/71805) (ICML 2026)
@@ -611,6 +730,11 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [Theoretical Modeling of Large Language Model Self-Improvement Training Dynamics Through Solver-Verifier Gap](https://proceedings.iclr.cc/paper_files/paper/2026/hash/1f6100363156cced8633f4e89dd8ceb1-Abstract-Conference.html) (ICLR 2026)
 - [Why DPO is a Misspecified Estimator and How to Fix It](https://proceedings.iclr.cc/paper_files/paper/2026/hash/8f6c674a7edf57912f1a5830f4a66e3f-Abstract-Conference.html) (ICLR 2026)
 - [Spurious Correlation Learning in Preference Optimization: Mechanisms, Consequences, and Mitigation via Tie Training](https://openreview.net/forum?id=Hpfybj9wkd) (ICML 2026) [:octocat:](https://github.com/cmoyacal/tie-training)
+- [Theoretical Limits of Language Model Alignment](https://openreview.net/forum?id=KCwm0j2Hii) (NeurIPS 2026)
+- [An Axiomatic Analysis of DPO and NLHF as Reference-Dependent Probabilistic Voting Rules](https://openreview.net/forum?id=U33O5GzkG8) (NeurIPS 2026)
+- [When Are Compositional Problems Learnable from Verifiable Rewards?](https://openreview.net/forum?id=dJ8kBICHqU) (NeurIPS 2026)
+- [Algorithmic Impact Reveals the Hidden Social Choice Structure of Alignment](https://openreview.net/forum?id=dnysHFYeGx) (NeurIPS 2026)
+- [Outcome-Based RL Provably Leads Transformers to Reason, but Only With the Right Data](https://openreview.net/forum?id=ctcKsexBkZ) (NeurIPS 2026)
 - [What Makes a Reward Model a Good Teacher? An Optimization Perspective](https://proceedings.neurips.cc/paper_files/paper/2025/hash/554e056fe2b6d9fd27ffcd3367ae1267-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/princeton-pli/what-makes-good-rm)
 - [When Can Proxies Improve the Sample Complexity of Preference Learning?](https://proceedings.mlr.press/v267/zhu25f.html) (ICML 2025)
 - [A Theoretical Framework for Partially-Observed Reward States in RLHF](https://proceedings.iclr.cc/paper_files/paper/2025/hash/38e7f39f0187b4a334ade462ecc33e96-Abstract-Conference.html) (ICLR 2025)

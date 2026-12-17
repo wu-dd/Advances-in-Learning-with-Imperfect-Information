@@ -1,7 +1,7 @@
 # Advances in Partial/Complementary Label Learning 
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
-<img src="https://img.shields.io/badge/Contributions-Welcome-278ea5" alt="Contrib"/> <img src="https://img.shields.io/badge/Number%20of%20Items-332-FF6F00" alt="PaperNum"/>
+<img src="https://img.shields.io/badge/Contributions-Welcome-278ea5" alt="Contrib"/> <img src="https://img.shields.io/badge/Number%20of%20Items-344-FF6F00" alt="PaperNum"/>
 
 **Advances in Partial/Complementary Label Learning** provides the most advanced and detailed information on partial/complementary label learning field.
 
@@ -9,9 +9,10 @@
 
 This list is part of [Advances in Learning with Imperfect Information](./README.md), curated and maintained by [Dong-Dong Wu](https://wu-dd.github.io/). You can also [browse, search and filter it online](https://wu-dd.github.io/Advances-in-Learning-with-Imperfect-Information/#pll). Suggestions are welcome by email.
 
-+ :octocat: Code (174 papers have official code)
++ :octocat: Code (175 papers have official code)
 
 ## Latest Updates
++ [2026/12/17] Added 7 NeurIPS 2026 papers (noisy-label learning and weak-label transition theory) and 5 high-scoring ICLR 2027 submissions (average rating ≥ 3.0 on the 1–4 scale; incomplete multi-view multi-label learning, heterogeneous annotation mechanisms, label provenance, dataset distillation under label noise). ICLR 2027 submissions are under review and are marked *ICLR submission 2027*.
 + [2026/10/24] Checked every entry: fixed broken/wrong paper links and venues (many arXiv entries are now published), added official code links (now 174 papers with code), removed off-topic and duplicate entries, reorganized the categories (new sections for instance-dependent PLL, complementary-label learning, foundation models, multi-label learning with partial annotations, graph and cross-modal retrieval), and added 130+ papers from top venues in 2024-2026.
 + [2026/03/16] Conducted another venue-by-venue and journal-by-journal semantic search (Google Scholar / Semantic Scholar / arXiv and venue pages), and added 20+ missing papers across NeurIPS/AAAI/TPAMI/PR/arXiv tracks (e.g., ComRank, What Makes PLL Effective, CausalPLL, Fast-MIPL, PR 2026 semi-supervised PLL papers, and several new arXiv 2025 PLL/partial-multi-label works).
 + [2025/09/22] Update some papers published on conferences. If you find some errors, please feel free to contact me!
@@ -97,6 +98,7 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 ### <u>Theory & Risk-Consistent Methods</u>
 
 - [Learnability with Partial Labels and Adaptive Nearest Neighbors](https://proceedings.mlr.press/v300/errandonea26a.html) (AISTATS 2026) [:octocat:](https://github.com/MachineLearningBCAM/Adaptive-nearest-neighbours-for-partial-labels)
+- [Consistent One-vs-All Losses Robust to Misspecification of the Weak Label Transition Model](https://openreview.net/forum?id=jH8P1bT8U2) (NeurIPS 2026)
 - [A Unified View of Forward and Backward Losses for Learning from Weak Labels](https://doi.org/10.1007/s10994-025-06841-x) (ML 2025)
 - [Learning with Complementary Labels Revisited: The Selected-Completely-at-Random Setting Is More Practical](https://arxiv.org/abs/2311.15502) (ICML 2024) [:octocat:](https://github.com/wwangwitsel/SCARCE)
 - [Towards Unbiased Exploration in Partial Label Learning](https://arxiv.org/abs/2307.00465) (JMLR 2024) [:octocat:](https://github.com/agapiR/partial-label-learning)
@@ -320,6 +322,9 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Multi-Label Learning with Partial Annotations</u>
 
+- [Coupling Error Exploration for Incomplete Multi-View Missing Multi-Label Classification](https://openreview.net/forum?id=76wocnPAme) (ICLR submission 2027)
+- [Consensus-Anchored Residual Learning for Incomplete Multi-View Multi-Label Classification](https://openreview.net/forum?id=CikiwAduFB) (ICLR submission 2027)
+- [Learning from Heterogeneous Annotation Mechanisms for Unified Retinal Prediction](https://openreview.net/forum?id=qmLxhIFroR) (ICLR submission 2027)
 - [LogicMix: Sample Mixing Data Augmentation for Multi-Label Image Classification with Partial Labels](https://doi.org/10.1016/j.patcog.2025.112186) (PR 2026)
 - [View Confidence Perception-Driven Incremental Prediction for Incomplete Multi-view Multi-label Learning](https://openreview.net/forum?id=WBWPvuJd9B) (NeurIPS 2026) [:octocat:](https://github.com/justsmart/VCPIP)
 - [Label-Guided Representation Learning for Incomplete Multi-View Multi-Label Classification](https://openreview.net/forum?id=cY2nPckqzQ) (ICML 2026)
@@ -594,11 +599,19 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 
 ### <u>Noisy-Label Learning</u>
 
+- [Label Provenance Learning: Modeling Where Noisy Labels Come From](https://openreview.net/forum?id=YDgH69Voak) (ICLR submission 2027)
+- [DeDD: Decontaminating Dataset Distillation under Label Noise](https://openreview.net/forum?id=amw8EFJkWp) (ICLR submission 2027)
 - [Bridging Generative and Discriminative Noisy-Label Learning via Direction-Agnostic EM Formulation](https://arxiv.org/abs/2308.01184) (TPAMI 2026) [:octocat:](https://github.com/lfb-1/EMNL)
 - [COVER-EL: Class cOVERage-Aware Noise Correction for Crowdsourced Labels via Elimination-Based Inference](https://doi.org/10.1109/TNNLS.2026.3722653) (TNNLS 2026)
 - [CLEX: Complementary Label Exchange Learning for Noisy Facial Expression Recognition](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_CLEX_Complementary_Label_Exchange_Learning_for_Noisy_Facial_Expression_Recognition_CVPR_2026_paper.html) (CVPR 2026)
 - [Jo-SNC: Combating Noisy Labels Through Fostering Self- and Neighbor-Consistency](https://doi.org/10.1109/TPAMI.2025.3646737) (TPAMI 2026) [:octocat:](https://github.com/NUST-Machine-Intelligence-Laboratory/Jo-SNC)
 - [Revisiting Learning with Noisy Labels: Active Forgetting and Noise Suppression](https://openaccess.thecvf.com/content/CVPR2026/html/Sheng_Revisiting_Learning_with_Noisy_Labels_Active_Forgetting_and_Noise_Suppression_CVPR_2026_paper.html) (CVPR 2026)
+- [Radial-Angular Geometry for Reliable Update Diagnosis in Noisy-Label Learning](https://openreview.net/forum?id=ERuc5l7i70) (NeurIPS 2026)
+- [Readiness-Aware Sample Selection for Noisy Labels with Class Imbalance](https://openreview.net/forum?id=KRjwe8CvhI) (NeurIPS 2026)
+- [GradTrack: Detecting Noisy Labels via Temporal Trajectories of Class-wise Gradient Misalignment](https://openreview.net/forum?id=x43qiqLUSG) (NeurIPS 2026) [:octocat:](https://github.com/AIML-MED/GradTrack)
+- [Leveraging Data Symmetries to Select an Optimal Subset of Training Data under Label Noise](https://openreview.net/forum?id=cwzwMwsjQA) (NeurIPS 2026)
+- [Memorization Is Folding: Topological Signatures of Noisy-Label Learning](https://openreview.net/forum?id=ahmoHHobId) (NeurIPS 2026)
+- [Optimal Transport Reweighting for Robust Learning under Spurious Correlations and Label Noise](https://openreview.net/forum?id=s2EZiHa9PF) (NeurIPS 2026)
 - [Gray Learning From Non-IID Data With Out-of-Distribution Samples](https://arxiv.org/abs/2206.09375) (TNNLS 2025) [:octocat:](https://github.com/Lawliet-zzl/GL)
 - [Adaptive Integration of Partial Label Learning and Negative Learning for Enhanced Noisy Label Learning](https://arxiv.org/abs/2312.09505) (AAAI 2024) [:octocat:](https://github.com/NUST-Machine-Intelligence-Laboratory/NPN)
 - [Mitigating Label Noise through Data Ambiguation](https://ojs.aaai.org/index.php/AAAI/article/view/29286) (AAAI 2024) [:octocat:](https://github.com/julilien/mitigatinglabelnoisedataambiguation)
