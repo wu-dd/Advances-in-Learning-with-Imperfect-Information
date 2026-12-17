@@ -10758,6 +10758,348 @@
    "venue": "ICML",
    "year": 2026,
    "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "noisy-preferences",
+   "title": "DenseDPO: Fine-Grained Temporal Preference Optimization for Video Diffusion Models",
+   "url": "https://openreview.net/forum?id=YFa7eULIeN",
+   "venue": "NeurIPS",
+   "year": 2025,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Test-time Alignment of Diffusion Models without Reward Over-optimization",
+   "url": "https://openreview.net/forum?id=vi3DjUhFVm",
+   "venue": "ICLR",
+   "year": 2025,
+   "code": "https://github.com/krafton-ai/DAS"
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Online Reward-Weighted Fine-Tuning of Flow Matching with Wasserstein Regularization",
+   "url": "https://openreview.net/forum?id=2IoFFexvuw",
+   "venue": "ICLR",
+   "year": 2025,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Efficient Diversity-Preserving Diffusion Alignment via Gradient-Informed GFlowNets",
+   "url": "https://openreview.net/forum?id=Aye5wL6TCn",
+   "venue": "ICLR",
+   "year": 2025,
+   "code": "https://github.com/lzzcd001/nabla-gfn"
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "DeRaDiff: Denoising Time Realignment of Diffusion Models",
+   "url": "https://openreview.net/forum?id=TL4cvNviw6",
+   "venue": "ICLR",
+   "year": 2026,
+   "code": "https://github.com/itsShahain/DeRaDiff"
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Diffusion Fine-Tuning via Reparameterized Policy Gradient of the Soft Q-Function",
+   "url": "https://openreview.net/forum?id=8zoxC9e23q",
+   "venue": "ICLR",
+   "year": 2026,
+   "code": "https://github.com/Shin-woocheol/SQDF"
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Consistent Noisy Latent Rewards for Trajectory Preference Optimization in Diffusion Models",
+   "url": "https://openreview.net/forum?id=qGihS60jfT",
+   "venue": "ICLR",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Diffusion Model as a Noise-Aware Latent Reward Model for Step-Level Preference Optimization",
+   "url": "https://openreview.net/forum?id=YB9VGCClv9",
+   "venue": "NeurIPS",
+   "year": 2025,
+   "code": "https://github.com/Kwai-Kolors/LPO"
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Adaptive Divergence Regularized Policy Optimization for Fine-tuning Generative Models",
+   "url": "https://openreview.net/forum?id=aXO0xg0ttW",
+   "venue": "NeurIPS",
+   "year": 2025,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "MJ-Bench: Is Your Multimodal Reward Model Really a Good Judge for Text-to-Image Generation?",
+   "url": "https://openreview.net/forum?id=woQKlen8EI",
+   "venue": "NeurIPS",
+   "year": 2025,
+   "code": "https://github.com/MJ-Bench/MJ-Bench"
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "When Policy Entropy Constraint Fails: Preserving Diversity in Flow-based RLHF via Perceptual Entropy",
+   "url": "https://openreview.net/forum?id=2TmlUKr7RZ",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Diffusion-DRF: Free, Rich, and Differentiable Reward for Video Diffusion Fine-Tuning",
+   "url": "https://openreview.net/forum?id=izqmMvuObQ",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": "https://github.com/YFWang1999/Diffusion-DRF"
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "B-Spar: Bayesian Sparse-Reward Modeling for RL-based Image Editing",
+   "url": "https://openreview.net/forum?id=aoUqzNEKpA",
+   "venue": "ICML",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Alignment-Guided Score Matching for Text-to-Image Alignment in Diffusion Models",
+   "url": "https://openreview.net/forum?id=vKWxArobP3",
+   "venue": "ICML",
+   "year": 2026,
+   "code": "https://github.com/jaayeon/AGSM"
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "The Reward Was in Your Data All Along: Correcting Flow Matching with Discriminator-Guided RL",
+   "url": "https://openreview.net/forum?id=ZEUZR2yKyB",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "PortraitGen: Anchoring GRPO with Real-Image Trajectories for Photorealistic Portrait Generation",
+   "url": "https://openreview.net/forum?id=Q0MRBPTAVT",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "Self-Supervised Direct Preference Optimization for Text-to-Image Diffusion Models",
+   "url": "https://openreview.net/forum?id=COifgrjzXR",
+   "venue": "NeurIPS",
+   "year": 2025,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "SPRO: Improving Image Generation via Self-Play",
+   "url": "https://openreview.net/forum?id=A4JiifkTzq",
+   "venue": "NeurIPS",
+   "year": 2025,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "Threshold-Guided Optimization for Visual Generative Models",
+   "url": "https://openreview.net/forum?id=B258ihKAk9",
+   "venue": "ICML",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "PISCES: Annotation-free Text-to-Video Post-Training via Optimal Transport-Aligned Rewards",
+   "url": "https://openreview.net/forum?id=wSfc8mDEjM",
+   "venue": "ICML",
+   "year": 2026,
+   "code": "https://github.com/roar-ai/pisces"
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "Temporal Concentration from Rollout Errors: Implicit Preference Optimization for Text-to-Video Diffusion",
+   "url": "https://openreview.net/forum?id=BPEHExx6a0",
+   "venue": "NeurIPS",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "Towards Better Alignment: Training Diffusion Models with Reinforcement Learning Against Sparse Rewards",
+   "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Hu_Towards_Better_Alignment_Training_Diffusion_Models_with_Reinforcement_Learning_Against_CVPR_2025_paper.html",
+   "venue": "CVPR",
+   "year": 2025,
+   "code": "https://github.com/hu-zijing/B2-DiffuRL"
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "DenseGRPO: From Sparse to Dense Reward for Flow Matching Model Alignment",
+   "url": "https://openreview.net/forum?id=nIwFge9nW0",
+   "venue": "ICLR",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "Alleviating Sparse Rewards by Modeling Step-Wise and Long-Term Sampling Effects in Flow-Based GRPO",
+   "url": "https://openreview.net/forum?id=ZSt77efXHI",
+   "venue": "ICML",
+   "year": 2026,
+   "code": "https://github.com/YunzeTong/TurningPoint-GRPO"
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "ToPO: Token-Oriented Preference Optimization for Text-to-Image Diffusion Models",
+   "url": "https://openreview.net/forum?id=S5MvBJhige",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "Blame Errant Words, Not the Canvas: Defect-Aware Spatial Credit Assignment for Visual Text Generation",
+   "url": "https://openreview.net/forum?id=NkJsmwoD38",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "Learning from Reflection: On-Policy Self-Distillation for Text-to-Image Generation",
+   "url": "https://openreview.net/forum?id=bYWDkFjA4k",
+   "venue": "ICLR submission",
+   "year": 2027,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "Personalized Image Generation via Human-in-the-loop Bayesian Optimization",
+   "url": "https://openreview.net/forum?id=sq3JUR4IDd",
+   "venue": "ICML",
+   "year": 2026,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "Doctor Approved: Generating Medically Accurate Skin Disease Images through AI-Expert Feedback",
+   "url": "https://openreview.net/forum?id=IPxOoU8aqt",
+   "venue": "NeurIPS",
+   "year": 2025,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "D-Fusion: Direct Preference Optimization for Aligning Diffusion Models with Visually Consistent Samples",
+   "url": "https://proceedings.mlr.press/v267/hu25ab.html",
+   "venue": "ICML",
+   "year": 2025,
+   "code": "https://github.com/hu-zijing/D-Fusion"
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Enhancing Reward Models for High-quality Image Generation: Beyond Text-Image Alignment",
+   "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Ba_Enhancing_Reward_Models_for_High-quality_Image_Generation_Beyond_Text-Image_Alignment_ICCV_2025_paper.html",
+   "venue": "ICCV",
+   "year": 2025,
+   "code": "https://github.com/BarretBa/ICTHP"
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Entropy-Adaptive Diffusion Policy Optimization with Dynamic Step Alignment",
+   "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Yan_Entropy-Adaptive_Diffusion_Policy_Optimization_with_Dynamic_Step_Alignment_ICCV_2025_paper.html",
+   "venue": "ICCV",
+   "year": 2025,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Rethinking DPO-style Diffusion Aligning Frameworks",
+   "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Wu_Rethinking_DPO-style_Diffusion_Aligning_Frameworks_ICCV_2025_paper.html",
+   "venue": "ICCV",
+   "year": 2025,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Parrot: Pareto-optimal Multi-Reward Reinforcement Learning Framework for Text-to-Image Generation",
+   "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/5562_ECCV_2024_paper.php",
+   "venue": "ECCV",
+   "year": 2024,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "imperfect-rewards",
+   "title": "Stable Preference: Redefining training paradigm of human preference model for Text-to-Image Synthesis",
+   "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4077_ECCV_2024_paper.php",
+   "venue": "ECCV",
+   "year": 2024,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "Scalable Ranked Preference Optimization for Text-to-Image Generation",
+   "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Karthik_Scalable_Ranked_Preference_Optimization_for_Text-to-Image_Generation_ICCV_2025_paper.html",
+   "venue": "ICCV",
+   "year": 2025,
+   "code": null
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "Cycle Consistency as Reward: Learning Image-Text Alignment without Human Preferences",
+   "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Bahng_Cycle_Consistency_as_Reward_Learning_Image-Text_Alignment_without_Human_Preferences_ICCV_2025_paper.html",
+   "venue": "ICCV",
+   "year": 2025,
+   "code": "https://github.com/hjbahng/CycleReward"
+  },
+  {
+   "topic": "gen",
+   "section": "weak-feedback",
+   "title": "IMG: Calibrating Diffusion Models via Implicit Multimodal Guidance",
+   "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Guo_IMG_Calibrating_Diffusion_Models_via_Implicit_Multimodal_Guidance_ICCV_2025_paper.html",
+   "venue": "ICCV",
+   "year": 2025,
+   "code": "https://github.com/SHI-Labs/IMG-Multimodal-Diffusion-Alignment"
   }
  ]
 }

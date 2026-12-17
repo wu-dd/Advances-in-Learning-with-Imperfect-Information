@@ -1,7 +1,7 @@
 # Generative Modeling with Imperfect Information
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
-<img src="https://img.shields.io/badge/Contributions-Welcome-278ea5" alt="Contrib"/> <img src="https://img.shields.io/badge/Number%20of%20Items-233-FF6F00" alt="PaperNum"/>
+<img src="https://img.shields.io/badge/Contributions-Welcome-278ea5" alt="Contrib"/> <img src="https://img.shields.io/badge/Number%20of%20Items-271-FF6F00" alt="PaperNum"/>
 
 A curated list of recent papers (2024 – now) on **generative modeling with imperfect information**, with a focus on **image generation**.
 
@@ -11,9 +11,10 @@ Papers are from top conferences and journals; a few recent, notable arXiv prepri
 
 This list is part of [Advances in Learning with Imperfect Information](./README.md), curated and maintained by [Dong-Dong Wu](https://wu-dd.github.io/). You can also [browse, search and filter it online](https://wu-dd.github.io/Advances-in-Learning-with-Imperfect-Information/#gen). Suggestions are welcome by email.
 
-+ :octocat: Code (119 papers have official code)
++ :octocat: Code (134 papers have official code)
 
 ## Latest Updates
++ [2026/12/17] Swept NeurIPS 2024–2026, ICML 2025–2026, ICLR 2025–2027 (submissions with average rating ≥ 3.0), CVPR 2025, ICCV 2025 and ECCV 2024 for papers on *Imperfect Feedback & Rewards*: added 38 papers (1 noisy preferences, 20 imperfect reward models, 17 weak / sparse feedback), covering reward over-optimization and diversity collapse, unreliable reward models on noisy latents, annotation-free and self-supervised preference data, and dense credit assignment for sparse rewards.
 + [2026/12/17] Added 30 NeurIPS 2026 papers and 19 high-scoring ICLR 2027 submissions (average rating ≥ 3.0 on the 1–4 scale): memorization and privacy in diffusion models, imperfect rewards for diffusion/flow alignment, imputation of missing data, contaminated and poisoned training data, long-tail and biased generation, scientific imaging, synthetic-data collapse. ICLR 2027 submissions are under review and are marked *ICLR submission 2027*.
 + [2026/10/25] First release.
 
@@ -290,6 +291,7 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [Smoothed Preference Optimization via ReNoise Inversion for Aligning Diffusion Models with Varied Human Preferences](https://proceedings.mlr.press/v267/lu25l.html) (ICML 2025) [:octocat:](https://github.com/JaydenLyh/SmPO)
 - [Automated Filtering of Human Feedback Data for Aligning Text-to-Image Diffusion Models](https://proceedings.iclr.cc/paper_files/paper/2025/hash/e0c67da735023128cddefd8fc854282c-Abstract-Conference.html) (ICLR 2025) [:octocat:](https://github.com/YangYongJin/FiFA-Official-Repo)
 - [When Preferences Diverge: Aligning Diffusion Models with Minority-Aware Adaptive DPO](https://arxiv.org/abs/2503.16921) (arXiv 2025) [:octocat:](https://github.com/fanfanffff1/Adaptive-DPO)
+- [DenseDPO: Fine-Grained Temporal Preference Optimization for Video Diffusion Models](https://openreview.net/forum?id=YFa7eULIeN) (NeurIPS 2025)
 
 <a name="imperfect-rewards" />
 
@@ -298,6 +300,7 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [Noise-Space Reward Alignment for Few-Step Generative Models](https://openreview.net/forum?id=Ul650mx1in) (ICLR submission 2027)
 - [PairReFL: Pairwise Reward Feedback Learning for Diffusion Models](https://openreview.net/forum?id=Xbzuq2Guj0) (ICLR submission 2027)
 - [NormGuard: Reward-Preserving Norm Constraints in Flow-Matching Reinforcement Learning](https://openreview.net/forum?id=lrpwOygf1b) (ICLR submission 2027)
+- [PortraitGen: Anchoring GRPO with Real-Image Trajectories for Photorealistic Portrait Generation](https://openreview.net/forum?id=Q0MRBPTAVT) (ICLR submission 2027)
 - [GARDO: Reinforcing Diffusion Models without Reward Hacking](https://openreview.net/forum?id=dmPzzDSb7m) (NeurIPS 2026) [:octocat:](https://github.com/tinnerhrhe/GARDO)
 - [Manifold Drift in Flow Preference Optimization: A Root Cause of Reward Hacking](https://openreview.net/forum?id=9dO9vJ1V5d) (NeurIPS 2026)
 - [Optimizing Visual Generative Models via Distribution-wise Rewards](https://openreview.net/forum?id=dxi8kGgKMM) (ICML 2026)
@@ -314,26 +317,62 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [TMPO: Trajectory Matching Policy Optimization for Diverse and Efficient Diffusion Alignment](https://openreview.net/forum?id=TL8RqtISvt) (NeurIPS 2026)
 - [Auto-Rubric as Reward: From Implicit Preference to Explicit Generative Criteria](https://openreview.net/forum?id=Zf9vqc7AeL) (NeurIPS 2026)
 - [Are we really tilting? The mechanics of reward guidance in flow and diffusion models](https://openreview.net/forum?id=y7pWRezznh) (NeurIPS 2026)
+- [DeRaDiff: Denoising Time Realignment of Diffusion Models](https://openreview.net/forum?id=TL4cvNviw6) (ICLR 2026) [:octocat:](https://github.com/itsShahain/DeRaDiff)
+- [Diffusion Fine-Tuning via Reparameterized Policy Gradient of the Soft Q-Function](https://openreview.net/forum?id=8zoxC9e23q) (ICLR 2026) [:octocat:](https://github.com/Shin-woocheol/SQDF)
+- [Consistent Noisy Latent Rewards for Trajectory Preference Optimization in Diffusion Models](https://openreview.net/forum?id=qGihS60jfT) (ICLR 2026)
+- [When Policy Entropy Constraint Fails: Preserving Diversity in Flow-based RLHF via Perceptual Entropy](https://openreview.net/forum?id=2TmlUKr7RZ) (NeurIPS 2026)
+- [Diffusion-DRF: Free, Rich, and Differentiable Reward for Video Diffusion Fine-Tuning](https://openreview.net/forum?id=izqmMvuObQ) (NeurIPS 2026) [:octocat:](https://github.com/YFWang1999/Diffusion-DRF)
+- [B-Spar: Bayesian Sparse-Reward Modeling for RL-based Image Editing](https://openreview.net/forum?id=aoUqzNEKpA) (ICML 2026)
+- [Alignment-Guided Score Matching for Text-to-Image Alignment in Diffusion Models](https://openreview.net/forum?id=vKWxArobP3) (ICML 2026) [:octocat:](https://github.com/jaayeon/AGSM)
+- [The Reward Was in Your Data All Along: Correcting Flow Matching with Discriminator-Guided RL](https://openreview.net/forum?id=ZEUZR2yKyB) (NeurIPS 2026)
 - [Data-regularized Reinforcement Learning for Diffusion Models at Scale](https://arxiv.org/abs/2512.04332) (arXiv 2025)
 - [Pref-GRPO: Pairwise Preference Reward-based GRPO for Stable Text-to-Image Reinforcement Learning](https://arxiv.org/abs/2508.20751) (arXiv 2025) [:octocat:](https://github.com/CodeGoat24/Pref-GRPO)
 - [Calibrated Multi-Preference Optimization for Aligning Diffusion Models](https://openaccess.thecvf.com/content/CVPR2025/html/Lee_Calibrated_Multi-Preference_Optimization_for_Aligning_Diffusion_Models_CVPR_2025_paper.html) (CVPR 2025)
+- [Test-time Alignment of Diffusion Models without Reward Over-optimization](https://openreview.net/forum?id=vi3DjUhFVm) (ICLR 2025) [:octocat:](https://github.com/krafton-ai/DAS)
+- [Online Reward-Weighted Fine-Tuning of Flow Matching with Wasserstein Regularization](https://openreview.net/forum?id=2IoFFexvuw) (ICLR 2025)
+- [Efficient Diversity-Preserving Diffusion Alignment via Gradient-Informed GFlowNets](https://openreview.net/forum?id=Aye5wL6TCn) (ICLR 2025) [:octocat:](https://github.com/lzzcd001/nabla-gfn)
+- [Diffusion Model as a Noise-Aware Latent Reward Model for Step-Level Preference Optimization](https://openreview.net/forum?id=YB9VGCClv9) (NeurIPS 2025) [:octocat:](https://github.com/Kwai-Kolors/LPO)
+- [Adaptive Divergence Regularized Policy Optimization for Fine-tuning Generative Models](https://openreview.net/forum?id=aXO0xg0ttW) (NeurIPS 2025)
+- [MJ-Bench: Is Your Multimodal Reward Model Really a Good Judge for Text-to-Image Generation?](https://openreview.net/forum?id=woQKlen8EI) (NeurIPS 2025) [:octocat:](https://github.com/MJ-Bench/MJ-Bench)
+- [Enhancing Reward Models for High-quality Image Generation: Beyond Text-Image Alignment](https://openaccess.thecvf.com/content/ICCV2025/html/Ba_Enhancing_Reward_Models_for_High-quality_Image_Generation_Beyond_Text-Image_Alignment_ICCV_2025_paper.html) (ICCV 2025) [:octocat:](https://github.com/BarretBa/ICTHP)
+- [Entropy-Adaptive Diffusion Policy Optimization with Dynamic Step Alignment](https://openaccess.thecvf.com/content/ICCV2025/html/Yan_Entropy-Adaptive_Diffusion_Policy_Optimization_with_Dynamic_Step_Alignment_ICCV_2025_paper.html) (ICCV 2025)
+- [Rethinking DPO-style Diffusion Aligning Frameworks](https://openaccess.thecvf.com/content/ICCV2025/html/Wu_Rethinking_DPO-style_Diffusion_Aligning_Frameworks_ICCV_2025_paper.html) (ICCV 2025)
 - [Bridging Model-Based Optimization and Generative Modeling via Conservative Fine-Tuning of Diffusion Models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/e68274fc4f158dbcbd4dddc672f7ee9c-Abstract-Conference.html) (NeurIPS 2024)
 - [Confronting Reward Overoptimization for Diffusion Models: A Perspective of Inductive and Primacy Biases](https://proceedings.mlr.press/v235/zhang24ch.html) (ICML 2024) [:octocat:](https://github.com/ZiyiZhang27/tdpo)
 - [Confidence-aware Reward Optimization for Fine-tuning Text-to-Image Models](https://proceedings.iclr.cc/paper_files/paper/2024/hash/275cabf15970186f9a4910702a77d357-Abstract-Conference.html) (ICLR 2024) [:octocat:](https://github.com/kykim0/TextNorm)
+- [Parrot: Pareto-optimal Multi-Reward Reinforcement Learning Framework for Text-to-Image Generation](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/5562_ECCV_2024_paper.php) (ECCV 2024)
+- [Stable Preference: Redefining training paradigm of human preference model for Text-to-Image Synthesis](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4077_ECCV_2024_paper.php) (ECCV 2024)
 
 <a name="weak-feedback" />
 
 ### <u>Weak / Sparse Feedback</u>
 
+- [ToPO: Token-Oriented Preference Optimization for Text-to-Image Diffusion Models](https://openreview.net/forum?id=S5MvBJhige) (ICLR submission 2027)
+- [Blame Errant Words, Not the Canvas: Defect-Aware Spatial Credit Assignment for Visual Text Generation](https://openreview.net/forum?id=NkJsmwoD38) (ICLR submission 2027)
+- [Learning from Reflection: On-Policy Self-Distillation for Text-to-Image Generation](https://openreview.net/forum?id=bYWDkFjA4k) (ICLR submission 2027)
 - [Towards Fine-Grained Attribution: Instance-Aware Preference Optimization for Aligning Diffusion Models](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Towards_Fine-Grained_Attribution_Instance-Aware_Preference_Optimization_for_Aligning_Diffusion_Models_CVPR_2026_paper.html) (CVPR 2026)
 - [Diffusion Negative Preference Optimization Made Simple](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4ee4857a7c7b6a45b75a6a30fdc38e3a-Abstract-Conference.html) (ICLR 2026)
 - [SAIL: Self-Amplified Iterative Learning for Diffusion Model Alignment with Minimal Human Feedback](https://proceedings.iclr.cc/paper_files/paper/2026/hash/db5425cedbb9cc2b3b3b163b2326a65e-Abstract-Conference.html) (ICLR 2026)
 - [Self-NPO: Data-Free Diffusion Model Enhancement via Truncated Diffusion Fine-Tuning](https://ojs.aaai.org/index.php/AAAI/article/view/37934) (AAAI 2026) [:octocat:](https://github.com/G-U-N/Diffusion-NPO)
 - [Meta-TTRL: A Metacognitive Framework for Self-Improving Test-Time Reinforcement Learning for T2I Generation in Unified Multimodal Models](https://openreview.net/forum?id=FCG3whxlfW) (NeurIPS 2026)
+- [Threshold-Guided Optimization for Visual Generative Models](https://openreview.net/forum?id=B258ihKAk9) (ICML 2026)
+- [PISCES: Annotation-free Text-to-Video Post-Training via Optimal Transport-Aligned Rewards](https://openreview.net/forum?id=wSfc8mDEjM) (ICML 2026) [:octocat:](https://github.com/roar-ai/pisces)
+- [Temporal Concentration from Rollout Errors: Implicit Preference Optimization for Text-to-Video Diffusion](https://openreview.net/forum?id=BPEHExx6a0) (NeurIPS 2026)
+- [DenseGRPO: From Sparse to Dense Reward for Flow Matching Model Alignment](https://openreview.net/forum?id=nIwFge9nW0) (ICLR 2026)
+- [Alleviating Sparse Rewards by Modeling Step-Wise and Long-Term Sampling Effects in Flow-Based GRPO](https://openreview.net/forum?id=ZSt77efXHI) (ICML 2026) [:octocat:](https://github.com/YunzeTong/TurningPoint-GRPO)
+- [Personalized Image Generation via Human-in-the-loop Bayesian Optimization](https://openreview.net/forum?id=sq3JUR4IDd) (ICML 2026)
 - [Ranking-based Preference Optimization for Diffusion Models from Implicit User Feedback](https://proceedings.neurips.cc/paper_files/paper/2025/hash/561dd71d04695c85e1c0f6a0fbe0bd85-Abstract-Conference.html) (NeurIPS 2025) [:octocat:](https://github.com/basiclab/DiffusionDRO)
 - [Removing Concepts from Text-to-Image Models with Only Negative Samples](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e3cd4c3748274cfde024873d4ae91600-Abstract-Conference.html) (NeurIPS 2025)
 - [Diffusion-NPO: Negative Preference Optimization for Better Preference Aligned Generation of Diffusion Models](https://proceedings.iclr.cc/paper_files/paper/2025/hash/b20852ac0a083262ecc98b49bca43086-Abstract-Conference.html) (ICLR 2025) [:octocat:](https://github.com/G-U-N/Diffusion-NPO)
 - [HERO: Human-Feedback Efficient Reinforcement Learning for Online Diffusion Model Finetuning](https://proceedings.iclr.cc/paper_files/paper/2025/hash/88cc4c853ae933055f980ad9f9c02967-Abstract-Conference.html) (ICLR 2025) [:octocat:](https://github.com/sony/hero)
+- [Self-Supervised Direct Preference Optimization for Text-to-Image Diffusion Models](https://openreview.net/forum?id=COifgrjzXR) (NeurIPS 2025)
+- [SPRO: Improving Image Generation via Self-Play](https://openreview.net/forum?id=A4JiifkTzq) (NeurIPS 2025)
+- [Towards Better Alignment: Training Diffusion Models with Reinforcement Learning Against Sparse Rewards](https://openaccess.thecvf.com/content/CVPR2025/html/Hu_Towards_Better_Alignment_Training_Diffusion_Models_with_Reinforcement_Learning_Against_CVPR_2025_paper.html) (CVPR 2025) [:octocat:](https://github.com/hu-zijing/B2-DiffuRL)
+- [Doctor Approved: Generating Medically Accurate Skin Disease Images through AI-Expert Feedback](https://openreview.net/forum?id=IPxOoU8aqt) (NeurIPS 2025)
+- [D-Fusion: Direct Preference Optimization for Aligning Diffusion Models with Visually Consistent Samples](https://proceedings.mlr.press/v267/hu25ab.html) (ICML 2025) [:octocat:](https://github.com/hu-zijing/D-Fusion)
+- [Scalable Ranked Preference Optimization for Text-to-Image Generation](https://openaccess.thecvf.com/content/ICCV2025/html/Karthik_Scalable_Ranked_Preference_Optimization_for_Text-to-Image_Generation_ICCV_2025_paper.html) (ICCV 2025)
+- [Cycle Consistency as Reward: Learning Image-Text Alignment without Human Preferences](https://openaccess.thecvf.com/content/ICCV2025/html/Bahng_Cycle_Consistency_as_Reward_Learning_Image-Text_Alignment_without_Human_Preferences_ICCV_2025_paper.html) (ICCV 2025) [:octocat:](https://github.com/hjbahng/CycleReward)
+- [IMG: Calibrating Diffusion Models via Implicit Multimodal Guidance](https://openaccess.thecvf.com/content/ICCV2025/html/Guo_IMG_Calibrating_Diffusion_Models_via_Implicit_Multimodal_Guidance_ICCV_2025_paper.html) (ICCV 2025) [:octocat:](https://github.com/SHI-Labs/IMG-Multimodal-Diffusion-Alignment)
 - [Aligning Diffusion Models by Optimizing Human Utility](https://proceedings.neurips.cc/paper_files/paper/2024/hash/2c487f8a54cf24c0684c32abc77fed56-Abstract-Conference.html) (NeurIPS 2024) [:octocat:](https://github.com/jacklishufan/diffusion-kto)
 - [Feedback Efficient Online Fine-Tuning of Diffusion Models](https://proceedings.mlr.press/v235/uehara24a.html) (ICML 2024) [:octocat:](https://github.com/zhaoyl18/SEIKO)
 
