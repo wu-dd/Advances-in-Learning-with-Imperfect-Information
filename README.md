@@ -15,9 +15,9 @@ Curated lists of papers and code on **machine learning when the supervision is i
 | Topic | What is imperfect | Papers | With code |
 |---|---|---:|---:|
 | [Partial & Complementary Label Learning](./partial-complementary-label-learning.md) | Classification when each training example comes with a set of candidate labels, only one of which is correct (partial labels), or with labels it does not belong to (complementary labels). | 344 | 175 |
-| [Generative Modeling with Imperfect Information](./generative-modeling.md) | Generative models, mostly for images, trained from corrupted, incomplete, biased or weakly labeled data, or aligned with noisy feedback. | 233 | 117 |
+| [Generative Modeling with Imperfect Information](./generative-modeling.md) | Generative models, mostly for images, trained from corrupted, incomplete, biased or weakly labeled data, or aligned with noisy feedback. | 233 | 119 |
 | [LLM Post-Training with Imperfect Information](./llm-post-training.md) | Fine-tuning and aligning language models when preference labels, reward models, verifiers or demonstrations are noisy, weak, incomplete or corrupted. | 572 | 249 |
-| **Total** | | **1149** | **541** |
+| **Total** | | **1149** | **543** |
 <!-- stats:end -->
 
 Each list keeps papers from top conferences and journals, links the official paper page and, where one exists, the official code (:octocat:). Within each section the newest papers come first.

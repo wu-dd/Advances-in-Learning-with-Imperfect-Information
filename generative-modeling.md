@@ -11,7 +11,7 @@ Papers are from top conferences and journals; a few recent, notable arXiv prepri
 
 This list is part of [Advances in Learning with Imperfect Information](./README.md), curated and maintained by [Dong-Dong Wu](https://wu-dd.github.io/). You can also [browse, search and filter it online](https://wu-dd.github.io/Advances-in-Learning-with-Imperfect-Information/#gen). Suggestions are welcome by email.
 
-+ :octocat: Code (117 papers have official code)
++ :octocat: Code (119 papers have official code)
 
 ## Latest Updates
 + [2026/12/17] Added 30 NeurIPS 2026 papers and 19 high-scoring ICLR 2027 submissions (average rating ≥ 3.0 on the 1–4 scale): memorization and privacy in diffusion models, imperfect rewards for diffusion/flow alignment, imputation of missing data, contaminated and poisoned training data, long-tail and biased generation, scientific imaging, synthetic-data collapse. ICLR 2027 submissions are under review and are marked *ICLR submission 2027*.
@@ -283,13 +283,13 @@ This list is part of [Advances in Learning with Imperfect Information](./README.
 - [Debiased DPO for Diffusion Models](https://openreview.net/forum?id=mVm3paaO7B) (NeurIPS 2026)
 - [When Preference Labels Fall Short: Aligning Diffusion Models from Real Data](https://openreview.net/forum?id=KyAEhJSyEC) (ICML 2026) [:octocat:](https://github.com/Cwyxx/RealAlign)
 - [CRAFT: Aligning Diffusion Models with Fine-Tuning Is Easier Than You Think](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_CRAFT_Aligning_Diffusion_Models_with_Fine-Tuning_Is_Easier_Than_You_CVPR_2026_paper.html) (CVPR 2026)
-- [$\alpha$-DPO: Robust Preference Alignment for Diffusion Models via $\alpha$ Divergence](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a4c17d9b88eaefc9bdf7c656ffc8ce55-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/yangli-lab/Diffusion_alpha-DPO_ICLR2026)
+- [α-DPO: Robust Preference Alignment for Diffusion Models via α Divergence](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a4c17d9b88eaefc9bdf7c656ffc8ce55-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/yangli-lab/Diffusion_alpha-DPO_ICLR2026)
 - [Learning from Noisy Preferences: A Semi-Supervised Learning Approach to Direct Preference Optimization](https://proceedings.iclr.cc/paper_files/paper/2026/hash/17061a94c3c7fda5fa24bbdd1832fa99-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/xinxinliu-ai/Semi-DPO)
 - [ViPO: Visual Preference Optimization at Scale](https://proceedings.iclr.cc/paper_files/paper/2026/hash/33bb58be3f0e903c75afa73d75b5c67e-Abstract-Conference.html) (ICLR 2026) [:octocat:](https://github.com/liming-ai/ViPO)
 - [Offline Preference Optimization for Rectified Flow with Noise-Tracked Pairs](https://icml.cc/virtual/2026/poster/64432) (ICML 2026)
 - [Smoothed Preference Optimization via ReNoise Inversion for Aligning Diffusion Models with Varied Human Preferences](https://proceedings.mlr.press/v267/lu25l.html) (ICML 2025) [:octocat:](https://github.com/JaydenLyh/SmPO)
-- [Automated Filtering of Human Feedback Data for Aligning Text-to-Image Diffusion Models](https://proceedings.iclr.cc/paper_files/paper/2025/hash/e0c67da735023128cddefd8fc854282c-Abstract-Conference.html) (ICLR 2025)
-- [When Preferences Diverge: Aligning Diffusion Models with Minority-Aware Adaptive DPO](https://arxiv.org/abs/2503.16921) (arXiv 2025)
+- [Automated Filtering of Human Feedback Data for Aligning Text-to-Image Diffusion Models](https://proceedings.iclr.cc/paper_files/paper/2025/hash/e0c67da735023128cddefd8fc854282c-Abstract-Conference.html) (ICLR 2025) [:octocat:](https://github.com/YangYongJin/FiFA-Official-Repo)
+- [When Preferences Diverge: Aligning Diffusion Models with Minority-Aware Adaptive DPO](https://arxiv.org/abs/2503.16921) (arXiv 2025) [:octocat:](https://github.com/fanfanffff1/Adaptive-DPO)
 
 <a name="imperfect-rewards" />
 

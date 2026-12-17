@@ -4633,7 +4633,7 @@
   {
    "topic": "gen",
    "section": "noisy-preferences",
-   "title": "$\\alpha$-DPO: Robust Preference Alignment for Diffusion Models via $\\alpha$ Divergence",
+   "title": "α-DPO: Robust Preference Alignment for Diffusion Models via α Divergence",
    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a4c17d9b88eaefc9bdf7c656ffc8ce55-Abstract-Conference.html",
    "venue": "ICLR",
    "year": 2026,
@@ -4673,7 +4673,7 @@
    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/e0c67da735023128cddefd8fc854282c-Abstract-Conference.html",
    "venue": "ICLR",
    "year": 2025,
-   "code": null
+   "code": "https://github.com/YangYongJin/FiFA-Official-Repo"
   },
   {
    "topic": "gen",
@@ -4682,7 +4682,7 @@
    "url": "https://arxiv.org/abs/2503.16921",
    "venue": "arXiv",
    "year": 2025,
-   "code": null
+   "code": "https://github.com/fanfanffff1/Adaptive-DPO"
   },
   {
    "topic": "gen",
